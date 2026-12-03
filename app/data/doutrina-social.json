@@ -18,7 +18,7 @@
       "titulo": "Dignidade da Pessoa Humana",
       "categoria": "doutrina-social",
       "resumo": "O princípio fundante de toda a Doutrina Social: cada pessoa possui valor infinito por ser criada à imagem e semelhança de Deus.",
-      "corpo": "A dignidade da pessoa humana é o princípio do qual derivam todos os demais princípios da Doutrina Social da Igreja. Fundamenta-se na afirmação bíblica de que o ser humano foi criado \"à imagem e semelhança de Deus\" (Gn 1,26-27) e foi elevado ainda mais pela Encarnação, na qual o próprio Filho de Deus assumiu a natureza humana. Dessa dignidade decorre que nenhuma pessoa pode ser tratada como simples meio para fins econômicos, políticos ou sociais — ela é sempre um fim em si mesma —, e que essa dignidade é intrínseca e inviolável, independente de idade, saúde, capacidade produtiva, nacionalidade ou qualquer outra condição.",
+      "corpo": "A dignidade da pessoa humana é o ponto de partida da Doutrina Social da Igreja. O Compêndio da Doutrina Social afirma que o homem, \"tomado na sua concretude histórica\", é \"o coração e a alma\" do ensinamento social católico (n. 107). Os demais princípios sociais, como o bem comum, a destinação universal dos bens, a subsidiariedade e a solidariedade, desenvolvem as exigências dessa dignidade.\n\nSua raiz está na Escritura. O Livro do Gênesis diz que Deus criou o ser humano \"à sua imagem\" e o criou homem e mulher (Gn 1,26-27). Por isso a pessoa, como ensina o Catecismo, \"não é somente alguma coisa, mas alguém\" (CIC, n. 357). Ela é capaz de conhecer-se, de possuir-se, de doar-se livremente e de entrar em comunhão com outras pessoas (Compêndio, n. 108). O Catecismo acrescenta que o ser humano é a única criatura na terra que Deus quis por si mesma (n. 356). Por isso ele nunca pode ser tratado como simples meio para fins econômicos, políticos ou sociais.\n\nA tradição cristã vê essa dignidade confirmada em Cristo. Ele é a \"imagem do Deus invisível\" (Cl 1,15), e o homem foi criado à imagem do Criador em Cristo (CIC, n. 1701). Ao se encarnar, o Filho de Deus assumiu a natureza humana, e isso mostra o valor de cada pessoa. A dignidade tem também um destino: o Catecismo ensina que ela se realiza na vocação à bem-aventurança divina (n. 1700) e que a pessoa, desde que é concebida, é destinada à bem-aventurança eterna (n. 1703).\n\nDessa visão decorrem várias consequências. A dignidade é intrínseca e inviolável. Ela se funda na criação e não depende de idade, saúde, utilidade, origem ou condição social. \"A imagem divina está presente em cada homem\" (CIC, n. 1702). A pessoa humana é unidade de corpo e alma: o corpo é humano porque é animado pela alma espiritual (nn. 364-365). Homem e mulher têm a mesma dignidade e igual valor (Compêndio, n. 111). A vida humana é sagrada e inviolável, porque só Deus é Senhor da vida e da morte (Compêndio, n. 112). A pessoa é também social por natureza e não um ser solitário (n. 110). Por isso a dignidade se vive na comunhão e na responsabilidade pelos outros. A liberdade é \"sinal privilegiado da imagem divina\" (CIC, n. 1705), e o direito de exercê-la é \"uma exigência inseparável da dignidade da pessoa humana\" (n. 1738).\n\nPara o fiel, esse princípio tem aplicações concretas. Ele pede respeito pela vida em todas as suas fases, atenção aos pobres, aos doentes, aos migrantes e a todos os que são descartados, defesa dos direitos humanos e trabalho justo. Pede também que as estruturas sociais, econômicas e políticas sirvam à pessoa e não a submetam. O Compêndio lembra que a relação com Deus é constitutiva do ser humano: ela pode ser esquecida ou ignorada, mas nunca eliminada (n. 109). Por isso a Igreja anuncia essa dignidade como verdade sobre o homem, que a razão pode reconhecer e que a fé confirma, e ao mesmo tempo denuncia as violações dela.",
       "tags": [
         "imagem de Deus",
         "Encarnação",
@@ -26,7 +26,27 @@
       ],
       "imagem": "https://upload.wikimedia.org/wikipedia/commons/f/f0/Sistine_Chapel_ceiling%2C_Creation_of_Adam.jpg",
       "imagem_credito": null,
-      "ordem": 1
+      "ordem": 1,
+      "fontes": [
+        "Catecismo da Igreja Católica, nn. 355-357 e 364-365",
+        "Catecismo da Igreja Católica, nn. 1700-1706 e 1738",
+        "Pontifício Conselho Justiça e Paz, Compêndio da Doutrina Social da Igreja (2004), nn. 107-114",
+        "Bíblia Sagrada, Gênesis 1,26-27; Colossenses 1,15"
+      ],
+      "faq": [
+        {
+          "pergunta": "Em que se fundamenta a dignidade da pessoa humana segundo a Igreja?",
+          "resposta": "Fundamenta-se no fato de que o ser humano foi criado à imagem de Deus (Gn 1,26-27). Por isso é pessoa, \"alguém\" e não apenas \"alguma coisa\" (CIC, n. 357). Essa dignidade não depende de idade, saúde, utilidade ou condição social."
+        },
+        {
+          "pergunta": "A dignidade humana pode ser perdida por quem comete o mal?",
+          "resposta": "Não. Ela vem da criação à imagem de Deus e não de méritos ou de capacidades. Por isso é inviolável e está presente em todo ser humano (CIC, n. 1702). A pessoa continua a ter essa dignidade mesmo quando age mal."
+        },
+        {
+          "pergunta": "Qual é a relação entre a dignidade da pessoa e a Doutrina Social da Igreja?",
+          "resposta": "A dignidade da pessoa é o ponto de partida de toda a Doutrina Social. O Compêndio afirma que o homem é \"o coração e a alma\" desse ensinamento (n. 107). Os demais princípios, como o bem comum, a subsidiariedade e a solidariedade, servem a essa dignidade."
+        }
+      ]
     },
     {
       "id": "doutrina-social:bem-comum",
@@ -55,7 +75,7 @@
       "titulo": "Subsidiariedade",
       "categoria": "doutrina-social",
       "resumo": "O princípio segundo o qual uma estrutura social maior não deve substituir a iniciativa e a responsabilidade que corpos menores podem exercer por si mesmos.",
-      "corpo": "Formulado classicamente por Pio XI na encíclica \"Quadragesimo Anno\" (1931), o princípio de subsidiariedade estabelece que \"assim como é injusto subtrair aos indivíduos o que eles podem realizar com a própria iniciativa e indústria para confiá-lo à comunidade, também é uma injustiça e, ao mesmo tempo, um grave dano e perturbação da boa ordem confiar a uma sociedade maior e mais elevada o que pode ser feito por comunidades menores e inferiores.\" O Estado e outras instituições maiores devem, portanto, apoiar e coordenar — não absorver ou substituir — a família, as associações locais e os corpos intermediários da sociedade, respeitando sua autonomia legítima.",
+      "corpo": "O princípio de subsidiariedade diz respeito à relação entre as pessoas, os grupos menores e as instâncias maiores da sociedade, em especial o Estado. Segundo ele, a comunidade mais ampla não deve tomar para si o que indivíduos, famílias e associações são capazes de fazer por conta própria. Deve ajudá-los quando precisarem. A palavra vem do latim subsidium, que significa ajuda ou apoio. O princípio não é uma regra contra o Estado. Ele define a maneira correta de o Estado e as demais instâncias maiores servirem ao bem comum.\n\nA formulação clássica aparece na encíclica Quadragesimo anno, de Pio XI (1931). Ali o Papa ensina que é injusto, além de grave dano e perturbação da boa ordem, entregar a uma sociedade maior e mais elevada o que comunidades menores e inferiores podem realizar. O Compêndio da Doutrina Social da Igreja lembra essa origem e apresenta a subsidiariedade como uma das diretrizes mais constantes e características da doutrina social (nn. 185-186). Em Quadragesimo anno, o Papa responde a uma época de crescente centralização estatal e de coletivismo.\n\nO Catecismo da Igreja Católica trata do tema ao falar da participação na vida social. Adverte que a socialização também oferece perigos e que uma intervenção exagerada do Estado pode ameaçar a liberdade e as iniciativas pessoais. Depois expõe o princípio: uma sociedade de ordem superior não deve interferir na vida interna de uma sociedade de ordem inferior, privando-a de suas competências. Deve antes apoiá-la, em caso de necessidade, e ajudá-la a coordenar sua ação com a dos demais componentes sociais, com vista ao bem comum (n. 1883). O Catecismo afirma ainda que esse princípio se opõe a todas as formas de coletivismo e marca os limites da intervenção do Estado (n. 1885).\n\nO fundamento último está na própria ordem da criação. O Catecismo observa que Deus não quis reservar só para Si o exercício de todos os poderes. Ele confia a cada criatura as funções que ela pode exercer, segundo as capacidades de sua natureza. Esse modo de governo, que respeita a liberdade humana, deve ser imitado na vida social e inspirar quem governa as comunidades humanas (n. 1884). Está ligado a isso o valor da pessoa, que é anterior à sociedade e à qual a vida social deve servir. O Compêndio explica que cada pessoa, família e corpo intermediário tem algo de original a oferecer à comunidade (n. 187).\n\nO princípio tem dois lados. No sentido positivo, as instâncias maiores devem apoiar, promover e, quando necessário, ajudar com recursos e coordenação. No sentido negativo, devem abster-se de restringir o espaço vital dos corpos menores. O Compêndio critica por isso o centralismo, a burocratização e o assistencialismo excessivo do Estado (n. 187). Admite também que o Estado exerça uma função de suplência em situações excepcionais, quando a sociedade civil não consegue agir por si ou há grave desequilíbrio social. Essa suplência, porém, não deve se prolongar nem se estender além do estritamente necessário (n. 188). A subsidiariedade não equivale, portanto, a um Estado mínimo nem a um Estado onipresente. Pede uma intervenção proporcionada e que respeite a autonomia de cada nível.\n\nNa vida do fiel, o princípio valoriza a família como primeira sociedade natural, e também as paróquias, as associações, as escolas, as obras de caridade e as comunidades locais. Esses corpos têm responsabilidade própria e não são meros executores de decisões vindas de cima. O princípio convida os cristãos a assumir iniciativa e responsabilidade no bem comum, sem esperar que tudo venha do poder público. Convida também quem governa a respeitar essas instâncias, sempre em vista do bem de todos. O Catecismo resume o ensino dizendo que nem o Estado nem qualquer sociedade mais abrangente devem substituir-se à iniciativa e à responsabilidade das pessoas e dos corpos intermediários (n. 1894).",
       "tags": [
         "Quadragesimo Anno",
         "Pio XI",
@@ -64,7 +84,27 @@
       ],
       "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Christmas_family_by_John_Lewis_Krimmel_c_1812.jpg",
       "imagem_credito": null,
-      "ordem": 3
+      "ordem": 3,
+      "fontes": [
+        "Catecismo da Igreja Católica, nn. 1883-1885",
+        "Catecismo da Igreja Católica, n. 1894",
+        "Pontifício Conselho Justiça e Paz, Compêndio da Doutrina Social da Igreja (2004), nn. 185-188",
+        "Papa Pio XI, encíclica Quadragesimo anno (1931)"
+      ],
+      "faq": [
+        {
+          "pergunta": "O que é o princípio de subsidiariedade?",
+          "resposta": "É o princípio da doutrina social segundo o qual uma sociedade maior, como o Estado, não deve tirar das pessoas e dos corpos menores o que eles podem fazer por si. Deve apoiá-los e ajudá-los a coordenar sua ação com a dos demais, em vista do bem comum (Catecismo, n. 1883)."
+        },
+        {
+          "pergunta": "A subsidiariedade significa que o Estado não deve intervir?",
+          "resposta": "Não. O Estado deve ajudar quando for necessário, e pode até suprir em situações excepcionais. Segundo o Compêndio, essa suplência não deve se prolongar além do estritamente necessário (n. 188)."
+        },
+        {
+          "pergunta": "Quem formulou o princípio de subsidiariedade?",
+          "resposta": "Sua formulação clássica é do Papa Pio XI na encíclica Quadragesimo anno (1931). Ele foi depois retomado no Compêndio da Doutrina Social da Igreja e no Catecismo da Igreja Católica."
+        }
+      ]
     },
     {
       "id": "doutrina-social:solidariedade",
@@ -72,7 +112,7 @@
       "titulo": "Solidariedade",
       "categoria": "doutrina-social",
       "resumo": "A determinação firme e perseverante de empenhar-se pelo bem comum, reconhecendo a interdependência entre todos os seres humanos.",
-      "corpo": "João Paulo II, na encíclica \"Sollicitudo Rei Socialis\" (1987), define a solidariedade não como \"um sentimento de vaga compaixão\", mas como \"a determinação firme e perseverante de empenhar-se pelo bem comum; ou seja, pelo bem de todos e de cada um, porque todos somos verdadeiramente responsáveis por todos.\" Reconhece a profunda interdependência que une hoje toda a família humana — econômica, cultural, política e ecológica — e converte essa constatação em exigência moral concreta de partilha e de responsabilidade mútua entre pessoas, povos e nações, especialmente diante das desigualdades globais.",
+      "corpo": "A solidariedade é um dos princípios centrais da Doutrina Social da Igreja e, ao mesmo tempo, uma virtude moral. Na encíclica Sollicitudo Rei Socialis (1987), São João Paulo II a define como a determinação firme e perseverante de empenhar-se pelo bem comum, isto é, pelo bem de todos e de cada um, porque todos somos verdadeiramente responsáveis por todos. Ele a distingue expressamente de um sentimento de compaixão vaga ou de enternecimento superficial (n. 38). A solidariedade não se reduz, portanto, a uma emoção passageira diante do sofrimento alheio. É uma decisão da vontade, que se mantém no tempo e se traduz em atos.\n\nA raiz do princípio está na unidade da família humana. Todos os homens e mulheres foram criados à imagem de Deus e têm a mesma dignidade. O mundo contemporâneo tornou visível uma interdependência real, que é econômica, cultural, política e ecológica. João Paulo II observa que essa interdependência, percebida como fato, deve converter-se em atitude moral. Quando se vive como virtude, ela se torna solidariedade. A Escritura já apontava esse caminho. São Paulo pede: \"Carregai os fardos uns dos outros\" (Gl 6,2). A parábola do Bom Samaritano (Lc 10,25-37) mostra um estrangeiro que se faz próximo de quem sofre. O juízo final em Mateus 25 identifica Cristo com os famintos, os doentes e os presos.\n\nO ensinamento do n. 39 da Sollicitudo Rei Socialis indica como a solidariedade se aplica dentro da sociedade e entre os povos. Quem tem mais bens e influência deve sentir-se responsável pelos mais fracos e estar disposto a partilhar o que tem. Os mais fracos, por sua vez, não devem adotar uma atitude puramente passiva nem destrutiva do tecido social. Devem fazer o que lhes cabe, defendendo ao mesmo tempo seus direitos legítimos. O Compêndio da Doutrina Social da Igreja retoma essa visão ao falar das \"estruturas de pecado\", que geram pobreza e exclusão e diante das quais se deve praticar \"a virtude essencial da solidariedade\" (n. 332). Ele também lembra que cada pessoa tem o dever de esforçar-se pelo desenvolvimento econômico de todos (n. 333).\n\nA solidariedade caminha junto com os demais princípios sociais. O Compêndio adverte que a solidariedade sem subsidiariedade pode degenerar em assistencialismo (n. 351). Por isso ela deve respeitar a iniciativa e a responsabilidade próprias das pessoas e dos grupos menores, ao mesmo tempo em que os ampara. Ela também está ligada ao bem comum e ao destino universal dos bens. Seu fundamento último é a caridade cristã, que a purifica e a eleva, como ensina João Paulo II ao relacioná-la com o amor ao próximo.\n\nNa vida concreta, a solidariedade pede do fiel atitudes pessoais e compromissos sociais. Entre elas estão a esmola e o voluntariado, a justiça nas relações de trabalho e o pagamento honesto de tributos. Pede também o cuidado com a criação, comum a todos, o acolhimento do migrante e o apoio a políticas que protejam os mais pobres. Em escala internacional, ela exige que as nações mais ricas não ignorem as mais pobres e que as relações econômicas respeitem a dignidade de todos os povos. Assim, a solidariedade deixa de ser um ideal abstrato e se torna um modo de viver o mandamento do amor.",
       "tags": [
         "Sollicitudo Rei Socialis",
         "João Paulo II",
@@ -80,7 +120,26 @@
       ],
       "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Vincent_van_Gogh_-_The_Good_Samaritan%2C_1890_-_Google_Art_Project.jpg",
       "imagem_credito": null,
-      "ordem": 4
+      "ordem": 4,
+      "fontes": [
+        "Papa João Paulo II, encíclica Sollicitudo Rei Socialis (1987), nn. 38-39",
+        "Compêndio da Doutrina Social da Igreja, nn. 332-333 e 351",
+        "Bíblia Sagrada: Gl 6,2; Lc 10,25-37; Mt 25,31-46"
+      ],
+      "faq": [
+        {
+          "pergunta": "Solidariedade é só sentir compaixão pelos pobres?",
+          "resposta": "Não. João Paulo II ensina que ela não é um sentimento de vaga compaixão, mas a determinação firme e perseverante de empenhar-se pelo bem comum. Exige decisão da vontade e ações concretas."
+        },
+        {
+          "pergunta": "Qual a diferença entre solidariedade e assistencialismo?",
+          "resposta": "A solidariedade promove a pessoa e respeita sua iniciativa e responsabilidade. O Compêndio da Doutrina Social adverte que, sem subsidiariedade, ela pode degenerar em assistencialismo (n. 351)."
+        },
+        {
+          "pergunta": "Por que a Igreja diz que todos somos responsáveis por todos?",
+          "resposta": "Porque a família humana é una, criada à imagem de Deus, e hoje está unida por laços reais de interdependência. Dessa constatação nasce a exigência moral de partilha e de responsabilidade mútua."
+        }
+      ]
     },
     {
       "id": "doutrina-social:destino-universal-dos-bens",
@@ -88,7 +147,7 @@
       "titulo": "Destino Universal dos Bens",
       "categoria": "doutrina-social",
       "resumo": "O princípio de que os bens da criação são destinados a toda a humanidade, o que relativiza — sem abolir — o direito de propriedade privada.",
-      "corpo": "A Doutrina Social ensina que Deus destinou a terra e tudo o que ela contém a toda a humanidade, de modo que os bens criados devem chegar equitativamente a todos, sob a orientação da justiça e com a caridade como companheira. O direito de propriedade privada é legítimo e necessário, mas subordinado a este destino universal originário: \"a propriedade privada... está subordinada ao destino universal dos bens\" (Gaudium et Spes, 69). Por isso a tradição social católica insiste que a propriedade tem sempre uma \"hipoteca social\" — não pode ser usada de modo a prejudicar o acesso de outros ao que é necessário para uma vida digna.",
+      "corpo": "O destino universal dos bens é um dos princípios fundamentais da Doutrina Social da Igreja. Ensina que Deus destinou a terra e tudo o que ela contém ao uso de todos os homens e de todos os povos. Segundo a Gaudium et Spes, n. 69, os bens criados devem chegar equitativamente a todos, sob a direção da justiça e com a companhia da caridade. O Compêndio da Doutrina Social da Igreja (n. 171) situa a raiz desse princípio no próprio ato criador: a pessoa precisa dos bens materiais para viver, e o Criador os quis para a família humana inteira.\n\nO princípio está ligado à Escritura. O livro do Gênesis mostra Deus confiando a terra ao ser humano para que a cultive e a guarde (Gn 1,28-29; 2,15). Os profetas e o Evangelho reprovam o acúmulo egoísta e lembram o dever para com o pobre. Em Mt 25,31-46, Cristo se identifica com os \"irmãos mais pequeninos\". O Compêndio (n. 183) recorda essa identificação ao tratar da responsabilidade cristã para com os pobres. O Catecismo (n. 2402) resume: Deus confiou a terra à gestão comum da humanidade, e os bens da criação se destinam a todo o gênero humano.\n\nA Igreja não nega o direito de propriedade privada. Ensina que ele é legítimo e útil. A Gaudium et Spes, n. 71, afirma que a propriedade privada e outras formas de domínio sobre bens externos são como uma extensão da liberdade humana. Elas garantem a cada pessoa e a cada família uma esfera de autonomia e estimulam a responsabilidade. O Catecismo (n. 2402) acrescenta que a apropriação dos bens é legítima para garantir a liberdade e a dignidade das pessoas e para permitir a solidariedade natural entre os homens. O Compêndio (n. 176) vê no trabalho uma via pela qual o ser humano se apropria de parte da terra, e quer essa propriedade acessível a todos.\n\nO que a Igreja afirma é a ordem entre esses dois elementos. O Compêndio (n. 172) chama o direito ao uso dos bens de direito natural, originário e prioritário, e o chama de \"primeiro princípio de toda a ordem ético-social\". Os demais direitos, inclusive o de propriedade, ficam subordinados a ele. Por isso a tradição cristã nunca considerou a propriedade absoluta (Compêndio, n. 177), e ela é um meio, não um fim. O Catecismo (n. 2403) diz que a propriedade privada, adquirida de forma justa, não anula a doação original da terra à humanidade, e que o destino universal dos bens continua primordial. A tradição social fala, nesse sentido, de uma \"hipoteca social\" que pesa sobre a propriedade.\n\nSão consequências práticas desse ensino. Quem possui bens deve vê-los também como comuns, em benefício de outros (Gaudium et Spes, n. 69; Catecismo, n. 2404). O proprietário é um administrador da providência divina, chamado a fazer os bens render e a partilhar seus frutos, começando pelo próximo. O Compêndio (n. 178) fala da função social da propriedade e do dever de não manter bens ociosos. O Catecismo (n. 2405) pede que os bens de produção sejam cuidados para beneficiar o maior número e que os bens de consumo sejam usados com moderação, reservando a melhor parte a quem precisa. À autoridade política cabe regular o exercício da propriedade em função do bem comum (Catecismo, n. 2406). Mesmo assim, o princípio não significa que tudo esteja à disposição de todos (Compêndio, n. 173). Pede modos e limites concretos, definidos por regras justas, nacionais e internacionais.\n\nPara o fiel, o destino universal dos bens pede um olhar sobre o próprio uso do dinheiro e das posses. Pede também solidariedade com os necessitados e atenção às estruturas que excluem povos inteiros do desenvolvimento. O Compêndio (n. 179) estende o princípio aos frutos do progresso técnico e científico. O mesmo texto (n. 184) lembra que a esmola é prática de justiça, e que atender às necessidades básicas dos pobres é um dever de justiça. A Igreja apresenta o princípio como serviço à dignidade de cada pessoa e ao bem comum, e rejeita tanto o coletivismo, que suprime a propriedade, quanto o apego idólatra às riquezas (Compêndio, n. 181).",
       "tags": [
         "propriedade privada",
         "Gaudium et Spes",
@@ -96,7 +155,26 @@
       ],
       "imagem": "https://upload.wikimedia.org/wikipedia/commons/6/61/Blue_Marble_Western_Hemisphere.jpg",
       "imagem_credito": null,
-      "ordem": 5
+      "ordem": 5,
+      "fontes": [
+        "Catecismo da Igreja Católica, nn. 2402-2406",
+        "Concílio Vaticano II, constituição pastoral Gaudium et Spes (1965), nn. 69 e 71",
+        "Pontifício Conselho Justiça e Paz, Compêndio da Doutrina Social da Igreja (2004), nn. 171-184"
+      ],
+      "faq": [
+        {
+          "pergunta": "O destino universal dos bens abole a propriedade privada?",
+          "resposta": "Não. A Igreja considera legítimo o direito à propriedade privada, que garante liberdade e responsabilidade. Esse direito, porém, é subordinado ao destino comum dos bens, que segundo o Catecismo (n. 2403) continua primordial."
+        },
+        {
+          "pergunta": "O que significa dizer que a propriedade tem uma \"hipoteca social\"?",
+          "resposta": "Significa que o proprietário não pode usar seus bens apenas em proveito próprio. Deve vê-los também como comuns e pô-los a serviço dos outros, como ensinam a Gaudium et Spes (n. 69) e o Catecismo (n. 2404)."
+        },
+        {
+          "pergunta": "Esse princípio quer dizer que tudo pertence a todos?",
+          "resposta": "Não. O Compêndio da Doutrina Social (n. 173) esclarece que o princípio não significa que tudo esteja à disposição de todos. Exige modos e limites concretos, definidos por regras justas."
+        }
+      ]
     },
     {
       "id": "doutrina-social:opcao-preferencial-pelos-pobres",
@@ -127,7 +205,7 @@
       "titulo": "Participação",
       "categoria": "doutrina-social",
       "resumo": "O direito e o dever de todo cidadão de contribuir ativamente para a vida cultural, econômica, social e política de sua comunidade.",
-      "corpo": "A participação é a série de atividades pelas quais o cidadão, individualmente ou associado a outros, contribui para a vida cultural, econômica, social e política da comunidade a que pertence. A Doutrina Social a considera um dever tanto quanto um direito: sistemas que excluem grandes parcelas da população da participação efetiva — por pobreza, discriminação ou autoritarismo político — ferem gravemente a dignidade humana e o bem comum, e por isso a Igreja defende a promoção ativa de estruturas democráticas e associativas que permitam a participação real de todos, especialmente dos mais marginalizados.",
+      "corpo": "A participação é o conjunto de atividades pelas quais o cidadão, individualmente ou associado a outros, contribui para a vida cultural, econômica, social e política da comunidade a que pertence. O Catecismo da Igreja Católica a define como o empenho voluntário e generoso da pessoa nos intercâmbios sociais. Ensina que todos devem participar da promoção do bem comum, cada um segundo o seu lugar e o seu papel, e que esse dever decorre da dignidade da pessoa humana (CIC, n. 1913).\n\nO Compêndio da Doutrina Social da Igreja trata da participação como consequência característica da subsidiariedade (n. 189). Ela é um dever, a ser exercido com consciência e responsabilidade e em vista do bem comum. Também não pode ficar restrita a alguns setores da vida social. A raiz bíblica e teológica está na dignidade de todo ser humano, criado à imagem de Deus e chamado a viver em comunhão com os outros. Por isso ninguém é mero espectador ou objeto da vida social, e cada pessoa é sujeito dela.\n\nO Catecismo situa o início da participação nas responsabilidades próprias de cada um. Ela começa quando a pessoa cuida da educação de sua família e trabalha com consciência, e por meio disso contribui para o bem dos outros e da sociedade (n. 1914). Em seguida, os cidadãos devem tomar parte ativa na vida pública, na medida do possível. As formas dessa participação variam conforme o país e a cultura. O Catecismo louva as nações em que o maior número possível de cidadãos pode participar da vida pública (n. 1915). A participação também exige conversão contínua dos parceiros sociais. A fraude e os expedientes que burlam a lei e as obrigações sociais são condenados como incompatíveis com a justiça (n. 1916).\n\nNo campo político, o Compêndio apresenta a participação como um dos pilares dos ordenamentos democráticos e como garantia de sua permanência. Afirma que toda democracia deve ser participativa, o que pede que os cidadãos sejam informados, ouvidos e envolvidos no exercício das funções (n. 190). A participação pode realizar-se em todas as relações possíveis entre o cidadão e as instituições, e depende do contexto histórico e social. Seus obstáculos culturais, jurídicos e sociais devem ser superados, e o Compêndio aponta a educação como caminho. Entre os desvios, o texto critica o cidadão que negocia vantagens com as instituições ou que se abstém de votar. Critica também os sistemas totalitários ou burocráticos que negam a participação real (n. 191).\n\nA Igreja liga a participação à educação e à cultura. O Catecismo diz que ela começa com a educação e a cultura (n. 1917). A autoridade deve fortalecer os valores que despertam a confiança dos membros do grupo e os estimulam a servir ao próximo. Disso resulta a atenção especial da Doutrina Social aos excluídos, como os pobres e os marginalizados. Eles ficam fora da vida comunitária por pobreza, discriminação ou autoritarismo, e isso fere a dignidade humana e o bem comum. Por isso a Igreja defende estruturas democráticas e associativas que permitam a participação real de todos.\n\nNa vida do fiel, isso significa cumprir bem os deveres do próprio estado, como família e trabalho, informar-se, colaborar com associações, sindicatos, comunidades e instituições civis, e acompanhar a vida pública com responsabilidade e respeito à justiça. A Igreja não impõe uma forma única de participação, que varia conforme a cultura e as circunstâncias. Mantém, porém, o princípio de que o bem comum é tarefa de todos.",
       "tags": [
         "cidadania",
         "democracia",
@@ -135,7 +213,25 @@
       ],
       "imagem": "https://upload.wikimedia.org/wikipedia/commons/1/11/Ambrogio_Lorenzetti_-_Effects_of_Good_Government_in_the_city_-_Google_Art_Project.jpg",
       "imagem_credito": null,
-      "ordem": 7
+      "ordem": 7,
+      "fontes": [
+        "Catecismo da Igreja Católica, nn. 1913-1917",
+        "Pontifício Conselho Justiça e Paz, Compêndio da Doutrina Social da Igreja (2004), nn. 189-191"
+      ],
+      "faq": [
+        {
+          "pergunta": "A participação na vida social e política é obrigatória para o católico?",
+          "resposta": "A Igreja a apresenta como dever e direito, enraizados na dignidade da pessoa e no serviço ao bem comum (CIC, n. 1913; Compêndio, n. 189). A forma concreta varia conforme a situação, a cultura e a vocação de cada um."
+        },
+        {
+          "pergunta": "Que relação há entre participação e subsidiariedade?",
+          "resposta": "O Compêndio chama a participação de consequência característica da subsidiariedade (n. 189). Se as pessoas e os grupos menores têm responsabilidade própria, cabe a eles contribuir ativamente para a vida da comunidade."
+        },
+        {
+          "pergunta": "A participação se limita à política?",
+          "resposta": "Não. Ela abrange a vida cultural, econômica, social e política, e começa nas responsabilidades próprias de cada um, como a família e o trabalho (CIC, n. 1914; Compêndio, n. 189)."
+        }
+      ]
     },
     {
       "id": "doutrina-social:dignidade-do-trabalho",
@@ -143,7 +239,7 @@
       "titulo": "Dignidade do Trabalho",
       "categoria": "doutrina-social",
       "resumo": "A doutrina de que o trabalho humano não é mera mercadoria, mas expressão da dignidade da pessoa e forma de colaboração com a obra criadora de Deus.",
-      "corpo": "Desde a encíclica fundadora \"Rerum Novarum\" (1891) até \"Laborem Exercens\" (1981), a Doutrina Social afirma que o trabalho possui um valor subjetivo que precede e supera seu valor objetivo de mercado: ele não é simples mercadoria a ser comprada e vendida ao menor custo, mas expressão da dignidade de quem trabalha e participa, ao transformar o mundo, da própria obra criadora de Deus. Disso decorrem exigências concretas: salário justo, condições dignas, direito ao descanso, à organização sindical e à proteção contra a exploração — o princípio de que \"o capital não pode subsistir sem o trabalho\" tanto quanto o trabalho depende de meios de produção.",
+      "corpo": "A Doutrina Social da Igreja ensina que o trabalho humano tem uma dignidade própria, que vem de quem trabalha. Ele não é só uma mercadoria nem um simples fator de produção. O Catecismo diz que o valor primordial do trabalho pertence ao próprio homem, que é o seu autor e o seu destinatário. Cita então a fórmula de João Paulo II: \"o trabalho é para o homem e não o homem para o trabalho\" (CIC, n. 2428). Nessa visão, o trabalho dá a cada pessoa o meio de sustentar a si mesma e à sua família e de servir à comunidade.\n\nO fundamento está na Escritura. No Gênesis, o homem é criado à imagem de Deus e recebe o mandato de submeter a terra e de cultivá-la. Na encíclica Laborem exercens (1981), João Paulo II lê esse mandato como uma dimensão fundamental da existência humana (n. 4). Distingue ainda o sentido objetivo do trabalho, que é aquilo que se produz, do sentido subjetivo, que é a pessoa que age livremente. O valor ético do trabalho depende primeiro do sujeito e só depois do tipo de tarefa ou do resultado (n. 6). Por isso o homem, ao trabalhar, participa da obra do Criador (n. 25). O Novo Testamento acrescenta que o próprio Cristo trabalhou com as mãos em Nazaré. São Paulo também exorta: \"Se alguém não quer trabalhar, também não coma\" (2Ts 3,10). O Catecismo recorda que o trabalho é um dever e pode ser meio de santificação (n. 2427).\n\nA Rerum novarum (1891), de Leão XIII, nasceu da questão operária da Revolução Industrial. Ela rejeitou a ideia de que a relação entre patrão e operário se resolva só pelo acordo livre das partes. Afirmou que o salário \"não deve ser insuficiente para assegurar a subsistência do operário sóbrio e honrado\" (n. 27). Defendeu o repouso, consagrado ao dia do Senhor (nn. 24-26), e o direito de formar associações (nn. 29-34). Afirmou também que o capital e o trabalho precisam um do outro: \"não pode haver capital sem trabalho, nem trabalho sem capital\" (n. 9). A Laborem exercens vai além e fala da prioridade do trabalho sobre o capital. O trabalho é a causa eficiente primária da produção, e o capital é um instrumento, fruto do trabalho acumulado (n. 12). A pessoa vem antes das coisas.\n\nDessa dignidade decorrem exigências concretas. O Catecismo ensina que o salário justo é o fruto legítimo do trabalho e deve levar em conta as necessidades e a contribuição de cada um. Acrescenta que \"o acordo das partes não basta\" para justificar moralmente o montante pago, e que recusar ou reter o salário pode ser grave injustiça (n. 2434). A Laborem exercens chama o justo salário de verificação concreta da justiça de todo o sistema econômico (n. 19). Os sindicatos são vistos como elemento indispensável da vida social, desde que busquem a justiça social e não a luta de classes pela luta nem sirvam a partidos (n. 20). A greve é legítima como recurso inevitável e proporcionado, mas deixa de ser aceitável quando há violência ou quando seus objetivos são alheios às condições de trabalho ou contrários ao bem comum (CIC, n. 2435). O acesso ao trabalho deve estar aberto a todos, sem discriminação injusta (n. 2433). O desemprego costuma ser um atentado à dignidade de quem o sofre (n. 2436).\n\nNa vida do fiel, isso pede atitudes diferentes conforme o lugar de cada um. Quem emprega deve buscar o bem das pessoas e não apenas o aumento dos lucros, que são necessários mas não bastam (n. 2432). Quem trabalha deve fazê-lo com competência e honestidade, e pode oferecer o esforço diário a Deus. O Estado e a sociedade devem proteger sobretudo os mais fracos. Para o cristão, o trabalho não é maldição nem ídolo. É um dever e também um caminho para servir ao próximo e para se unir à obra de Deus.",
       "tags": [
         "Rerum Novarum",
         "Laborem Exercens",
@@ -152,7 +248,27 @@
       ],
       "imagem": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Ford_Madox_Brown_-_Work_-_Google_Art_Project.jpg",
       "imagem_credito": null,
-      "ordem": 8
+      "ordem": 8,
+      "fontes": [
+        "Catecismo da Igreja Católica, nn. 2426-2436",
+        "Papa João Paulo II, encíclica Laborem exercens (1981), nn. 4, 6, 12, 19, 20 e 25",
+        "Papa Leão XIII, encíclica Rerum novarum (1891), nn. 9, 24-27 e 29-34",
+        "Bíblia Sagrada, Gênesis 1,28 e 2,15; 2 Tessalonicenses 3,10"
+      ],
+      "faq": [
+        {
+          "pergunta": "Por que a Igreja diz que o trabalho não é uma mercadoria?",
+          "resposta": "Porque quem trabalha é uma pessoa, com dignidade própria, e não um objeto de compra e venda. Segundo o Catecismo, \"o trabalho é para o homem e não o homem para o trabalho\" (n. 2428). Por isso o valor do trabalho não se reduz ao preço de mercado."
+        },
+        {
+          "pergunta": "O que a Igreja entende por salário justo?",
+          "resposta": "É a remuneração que corresponde ao fruto legítimo do trabalho e leva em conta as necessidades e a contribuição de cada um. O Catecismo afirma que o simples acordo entre as partes não basta para tornar justo o valor pago (n. 2434)."
+        },
+        {
+          "pergunta": "A Igreja aprova a greve e os sindicatos?",
+          "resposta": "A Igreja reconhece os sindicatos como elemento indispensável da vida social, quando buscam a justiça. Aceita a greve como recurso inevitável e proporcionado, mas não quando há violência ou objetivos alheios às condições de trabalho ou contrários ao bem comum (CIC, n. 2435)."
+        }
+      ]
     },
     {
       "id": "doutrina-social:cuidado-da-casa-comum",
@@ -182,7 +298,7 @@
       "titulo": "Promoção da Paz",
       "categoria": "doutrina-social",
       "resumo": "A paz como obra da justiça, fruto de uma ordem social fundada na verdade, na liberdade, no amor e na justiça, não mera ausência de guerra.",
-      "corpo": "A Doutrina Social rejeita a noção de paz como simples ausência de conflito armado, definindo-a, com João XXIII na encíclica \"Pacem in Terris\" (1963), como fruto de uma ordem social fundada sobre a verdade, construída segundo a justiça, vivificada e integrada pela caridade e posta em prática na liberdade. Nessa visão, a paz é obra da justiça: onde há profunda desigualdade, opressão ou exclusão, a paz permanece frágil ou ilusória, e a Igreja insiste na busca de solução pacífica dos conflitos, no desarmamento e na cooperação internacional como caminhos concretos para consolidá-la.",
+      "corpo": "A paz, na Doutrina Social da Igreja, não se reduz à ausência de guerra. O Compêndio da Doutrina Social da Igreja dedica a ela um capítulo inteiro, \"A promoção da paz\". Ali a paz aparece como dom de Deus e, ao mesmo tempo, como tarefa confiada aos homens. Na encíclica Pacem in terris (1963), João XXIII descreve a paz entre os seres humanos e entre os povos como uma ordem fundada sobre a verdade, construída segundo a justiça, vivificada e integrada pela caridade e posta em prática na liberdade. Esses quatro pilares mostram que a paz não vem só de tratados ou do equilíbrio de forças. Ela exige uma ordem social em que a dignidade de cada pessoa seja reconhecida.\n\nA raiz bíblica está na ideia de shalom, a plenitude de bem-estar e de relações justas, e no texto de Isaías: \"o fruto da justiça será a paz\" (Is 32,17). Nos Evangelhos, Cristo é apresentado como a nossa paz. Ele proclama bem-aventurados os pacificadores (Mt 5,9) e reconcilia em si mesmo o gênero humano (Ef 2,14-16). Por isso o Compêndio, ao tratar da paz como fruto da justiça e da caridade (nn. 494-495), liga a paz ao respeito pelo equilíbrio de todas as dimensões da pessoa e à busca diária da ordem querida por Deus. Onde há desigualdade profunda, opressão ou exclusão, a paz fica frágil. Por isso a promoção da paz anda junto com a defesa dos direitos humanos, com a solidariedade e com o desenvolvimento dos povos.\n\nA Igreja reconhece, porém, que a paz pode falhar e que a guerra continua a ser uma realidade. O Compêndio afirma que uma guerra de agressão é intrinsecamente imoral (n. 500). Admite a legítima defesa, que tem condições rigorosas, herdadas da tradição da \"guerra justa\". Também recorda o dever de proteger os inocentes e a importância das instituições internacionais, que podem tomar medidas contra quem ameaça a paz. Condena ainda o terrorismo. A Igreja não trata esses temas como questões só técnicas ou políticas. Para ela, o recurso à força é sempre um último caso e deve respeitar a lei moral.\n\nO desarmamento é um dos caminhos concretos que a Igreja propõe. A Doutrina Social defende um desarmamento geral, equilibrado e controlado (n. 508). Destaca a gravidade particular das armas de destruição em massa (n. 509) e pede limites às armas de efeitos indiscriminados, como as minas antipessoais (n. 510). João XXIII já pedia, na Pacem in terris, que a confiança mútua entre os povos substituísse o equilíbrio do terror. Isso vale também para a cooperação internacional e a solução negociada dos conflitos.\n\nPara o fiel, a paz tem uma dimensão pessoal e outra comunitária. A Igreja se apresenta como sinal e instrumento de paz no mundo (n. 516). Nesse caminho, o perdão e a reconciliação ocupam um lugar central, sem anular as exigências da justiça (nn. 517-518). A oração é a primeira contribuição do cristão (n. 519). Ela se une ao empenho na família, no trabalho e na vida pública e a gestos como a Jornada Mundial da Paz, celebrada em 1º de janeiro (n. 520). Em todos esses planos, a paz é obra da justiça e fruto da caridade.",
       "tags": [
         "Pacem in Terris",
         "João XXIII",
@@ -191,7 +307,26 @@
       ],
       "imagem": "https://upload.wikimedia.org/wikipedia/commons/5/5c/Peter_Paul_Rubens_-_Allegory_on_the_Blessings_of_Peace_-_WGA20333.jpg",
       "imagem_credito": null,
-      "ordem": 10
+      "ordem": 10,
+      "fontes": [
+        "Compêndio da Doutrina Social da Igreja, nn. 488-520 (cap. XI, \"A promoção da paz\")",
+        "Papa João XXIII, encíclica Pacem in terris (1963)",
+        "Bíblia Sagrada, Isaías 32,17; Mateus 5,9; Efésios 2,14-16"
+      ],
+      "faq": [
+        {
+          "pergunta": "A paz, para a Igreja, é só a ausência de guerra?",
+          "resposta": "Não. A Doutrina Social entende a paz como fruto de uma ordem social fundada na verdade, na justiça, na caridade e na liberdade, como ensina João XXIII na Pacem in terris. Onde há opressão ou exclusão grave, a paz continua frágil, mesmo sem conflito armado."
+        },
+        {
+          "pergunta": "A Igreja admite alguma forma de guerra?",
+          "resposta": "O Compêndio declara que a guerra de agressão é intrinsecamente imoral (n. 500). Admite a legítima defesa, mas com condições rigorosas, segundo a tradição da \"guerra justa\", e sempre como último recurso."
+        },
+        {
+          "pergunta": "O que a Igreja propõe para construir a paz?",
+          "resposta": "Propõe a justiça, o perdão e a reconciliação, a solução pacífica dos conflitos, a cooperação internacional e o desarmamento geral, equilibrado e controlado. Propõe também a oração pela paz."
+        }
+      ]
     },
     {
       "id": "doutrina-social:direitos-humanos",
@@ -199,7 +334,7 @@
       "titulo": "Direitos Humanos",
       "categoria": "doutrina-social",
       "resumo": "O reconhecimento, fundado na dignidade da pessoa, de que todo ser humano possui direitos universais, invioláveis e inalienáveis que nenhum poder pode legitimamente suprimir.",
-      "corpo": "Foi João XXIII, na encíclica \"Pacem in Terris\" (1963), quem apresentou pela primeira vez de modo sistemático, no magistério pontifício, uma lista de direitos fundados diretamente na dignidade da pessoa humana: o direito à vida e a um nível de vida digno, à liberdade de buscar a verdade e de se exprimir, à educação, ao trabalho e a condições justas de trabalho, e à participação na vida pública — sempre acompanhados dos deveres correspondentes que lhes dão sentido.\n\nA Doutrina Social insiste que esses direitos são universais, valendo para todo ser humano sem distinção de raça, nação ou condição social, e indivisíveis: os direitos civis e políticos não podem ser separados dos direitos econômicos, sociais e culturais, sob pena de se defender a liberdade de uns esquecendo a subsistência digna de todos.",
+      "corpo": "Os direitos humanos são as exigências que decorrem da dignidade de cada pessoa e que a ordem social e jurídica deve reconhecer e proteger. Para a Doutrina Social da Igreja, o esforço de reconhecê-los e proclamá-los é um dos mais relevantes para responder às exigências da dignidade humana. O Compêndio da Doutrina Social da Igreja lembra, a esse respeito, que João Paulo II chamou a Declaração Universal dos Direitos do Homem (1948) de «uma pedra miliária no caminho do progresso moral da humanidade» (n. 152).\n\nO fundamento desses direitos não é a vontade do Estado nem o consenso entre os homens. O Compêndio o situa na dignidade de cada ser humano, que a razão apreende e que a fé confirma. A redenção de Cristo assumiu essa dignidade ferida pelo pecado. A fonte última dos direitos está no próprio homem e em Deus, seu Criador (n. 153). Por isso a Igreja os considera universais, invioláveis e inalienáveis. Valem para todos, em todo tempo e lugar. Nenhum poder pode suprimi-los legitimamente, e ninguém pode ser privado deles. Esses mesmos termos aparecem na encíclica Pacem in terris, de João XXIII (1963, n. 9). Ali, os direitos e deveres da pessoa «emanam direta e simultaneamente» de sua natureza.\n\nA Pacem in terris traz uma extensa lista desses direitos. Entre eles estão a existência e um digno padrão de vida (n. 11), o bom nome, a liberdade de buscar a verdade e de se exprimir (n. 12) e a educação (n. 13). Também aparecem o culto a Deus segundo a consciência (n. 14), a escolha do estado de vida e a constituição da família (nn. 15-17) e o trabalho em condições dignas, com remuneração justa (nn. 18-22). A lista inclui ainda a associação (n. 23), a participação na vida pública e a tutela jurídica (nn. 26-27). O Compêndio retoma esse ensino, junto com o do Concílio Vaticano II, de Paulo VI e de João Paulo II. Ele vê na liberdade religiosa a fonte e a síntese desses direitos (n. 155). A mesma encíclica saudou a Declaração Universal de 1948 como um passo importante. Notou, porém, que houve objeções a alguns de seus pontos (nn. 143-144).\n\nOutro traço do ensino é a indivisibilidade. Segundo o Compêndio, os direitos devem ser protegidos em conjunto e não apenas isoladamente, porque a proteção parcial equivale a não os reconhecer. Eles respondem às necessidades essenciais da pessoa, tanto espirituais quanto materiais (n. 154). Assim, a defesa das liberdades civis e políticas não pode dispensar a defesa das condições concretas de uma vida digna, como alimento, moradia, saúde e trabalho.\n\nDireitos e deveres andam juntos. A Pacem in terris ensina que ambos derivam da lei natural. O direito à existência, por exemplo, implica o dever de conservar a vida, e o direito de buscar a verdade implica o dever de ampliar o conhecimento. O direito de cada um gera nos demais o dever de reconhecê-lo e respeitá-lo (nn. 28-30). O Compêndio fala em direitos e deveres «indissoluvelmente unidos» e diz que reivindicar direitos sem assumir responsabilidades é contraditório (n. 156). Ele estende o campo dos direitos aos povos e às nações (n. 157). Também denuncia a distância entre a «letra» e o «espírito» dos direitos humanos, muitas vezes respeitados só formalmente (n. 158).\n\nPara o fiel, a defesa dos direitos humanos faz parte da missão da Igreja. O Compêndio afirma que o anúncio do fundamento cristão desses direitos e a denúncia de suas violações devem andar juntos, e que o anúncio é «sempre mais importante» que a denúncia (n. 159). Na vida concreta, isso significa respeitar a dignidade de todo próximo, sobretudo dos mais frágeis, e assumir os deveres que correspondem aos direitos que cada um reivindica.",
       "tags": [
         "Pacem in Terris",
         "João XXIII",
@@ -207,7 +342,25 @@
       ],
       "imagem": null,
       "imagem_credito": null,
-      "ordem": 11
+      "ordem": 11,
+      "fontes": [
+        "Compêndio da Doutrina Social da Igreja, nn. 152-159",
+        "Papa João XXIII, encíclica Pacem in terris (1963), nn. 9-30 e 143-144"
+      ],
+      "faq": [
+        {
+          "pergunta": "Em que a Igreja fundamenta os direitos humanos?",
+          "resposta": "Na dignidade de cada pessoa, que a razão reconhece e a fé confirma. Segundo o Compêndio, a fonte última dos direitos não é a vontade humana nem o Estado, mas o próprio homem e Deus, seu Criador (n. 153)."
+        },
+        {
+          "pergunta": "O que significa dizer que os direitos humanos são indivisíveis?",
+          "resposta": "Significa que devem ser protegidos em conjunto, e não de modo parcial, porque a proteção parcial equivale a não os reconhecer. Eles atendem às necessidades espirituais e materiais da pessoa (Compêndio, n. 154)."
+        },
+        {
+          "pergunta": "Quem tem direitos também tem deveres?",
+          "resposta": "Sim. A Pacem in terris ensina que direitos e deveres derivam da mesma lei natural. O Compêndio os chama de «indissoluvelmente unidos» (n. 156). O direito de uma pessoa cria nos outros o dever de respeitá-lo."
+        }
+      ]
     },
     {
       "id": "doutrina-social:justica-social",
@@ -215,7 +368,7 @@
       "titulo": "Justiça Social",
       "categoria": "doutrina-social",
       "resumo": "A exigência de que as estruturas econômicas, jurídicas e políticas de uma sociedade sejam ordenadas de modo a garantir a cada pessoa e a cada grupo o que lhe é devido.",
-      "corpo": "A expressão \"justiça social\" aparece pela primeira vez numa encíclica social com Pio XI, em \"Quadragesimo Anno\" (1931): o Papa ensina que a justiça e a caridade sociais devem penetrar completamente as instituições dos povos e toda a vida da sociedade, citando como aplicação concreta a exigência de um salário justo para o trabalhador.\n\nA justiça social vai além da justiça que rege as trocas entre indivíduos particulares: aplica-se às próprias estruturas e instituições, exigindo que nenhuma classe, grupo ou categoria de pessoas seja sistematicamente prejudicada pelo modo como a sociedade está organizada. É, por isso, um princípio distinto — embora complementar — do bem comum e da virtude cardeal da justiça já tratados nesta mesma categoria de conteúdos.",
+      "corpo": "A expressão \"justiça social\" nasceu no pensamento social do século XIX e entrou com força no ensino pontifício no século XX. O Papa Pio XI a empregou em \"Quadragesimo Anno\" (1931), quarenta anos depois da \"Rerum novarum\". Nesse documento, ele pede que a justiça e a caridade sociais penetrem as instituições dos povos e toda a vida da sociedade. Entre as aplicações concretas está o salário justo do trabalhador. Desde então, o tema é parte estável da Doutrina Social da Igreja.\n\nO Catecismo da Igreja Católica trata do assunto nos nn. 1928-1942. Segundo o n. 1928, a sociedade assegura a justiça social quando realiza as condições que permitem a cada pessoa e a cada associação obter o que lhe é devido, segundo a sua natureza e vocação. Por isso, a justiça social se liga ao bem comum e ao exercício da autoridade. Ela vai além da justiça que rege as trocas entre indivíduos. Seu objeto são as estruturas e instituições econômicas, jurídicas e políticas, que não devem prejudicar de modo sistemático nenhuma classe ou grupo.\n\nO fundamento está na dignidade da pessoa humana. O Catecismo ensina que a justiça social só é possível com o respeito à dignidade transcendente da pessoa, que é o fim último da sociedade (n. 1929). Os direitos que dela decorrem são anteriores à sociedade e a obrigam (n. 1930). Todos os seres humanos têm a mesma natureza, a mesma origem e a mesma vocação à bem-aventurança divina, e por isso possuem igual dignidade (n. 1934). A Escritura sustenta essa convicção. O homem foi criado à imagem de Deus (Gn 1,27). Cristo se identifica com os pequeninos: \"foi a mim que o fizestes\" (Mt 25,40). O Catecismo cita essa passagem ao falar do dever de servir ao próximo, mais urgente quanto mais indefeso ele for (n. 1932).\n\nA Igreja não nega que haja diferenças entre as pessoas. Elas diferem em idade, capacidades, oportunidades e riqueza, e o Catecismo vê nisso um estímulo à generosidade e à partilha (nn. 1936-1937). Condena, porém, as desigualdades injustas que atingem milhões de pessoas e contradizem o Evangelho. As desigualdades econômicas e sociais excessivas são obstáculo à justiça, à dignidade e à paz (n. 1938). Também rejeita qualquer discriminação nos direitos fundamentais (n. 1935).\n\nO Catecismo liga a justiça social à solidariedade, chamada também \"amizade\" ou \"caridade social\", que é exigência da fraternidade humana e cristã (n. 1939). Ela aparece na repartição dos bens, na remuneração justa do trabalho e no empenho por uma ordem social mais justa, em que os conflitos se resolvam pela negociação (n. 1940). Estende-se às relações entre as nações, onde é exigência moral e favorece a paz (n. 1941).\n\nPara o fiel, isso significa que a justiça social não se reduz à esmola nem ao dever do Estado. A caridade pessoal continua necessária, mas não basta para sanar estruturas injustas. O cristão é chamado a cumprir com honestidade seus deveres profissionais e cívicos, a pagar o salário justo, a respeitar os direitos dos outros e a participar da vida social segundo sua vocação. A justiça social é distinta do bem comum e da virtude cardeal da justiça, mas é complementar a ambos.",
       "tags": [
         "Quadragesimo Anno",
         "Pio XI",
@@ -224,7 +377,26 @@
       ],
       "imagem": null,
       "imagem_credito": null,
-      "ordem": 12
+      "ordem": 12,
+      "fontes": [
+        "Catecismo da Igreja Católica, nn. 1928-1942",
+        "Papa Pio XI, encíclica Quadragesimo Anno (1931)",
+        "Compêndio da Doutrina Social da Igreja (2004)"
+      ],
+      "faq": [
+        {
+          "pergunta": "O que é justiça social segundo a Igreja?",
+          "resposta": "É a exigência de que a sociedade crie as condições para que pessoas e grupos recebam o que lhes é devido, segundo sua natureza e vocação (Catecismo, n. 1928). Ela se funda na dignidade da pessoa humana."
+        },
+        {
+          "pergunta": "Qual a diferença entre justiça social e caridade?",
+          "resposta": "A justiça social diz respeito ao que é devido e às estruturas da sociedade. A caridade é o amor que vai além do devido. O Catecismo chama a solidariedade de \"caridade social\" (n. 1939), e uma completa a outra."
+        },
+        {
+          "pergunta": "A Igreja condena toda desigualdade?",
+          "resposta": "Não. O Catecismo reconhece diferenças de talentos e de condições (nn. 1936-1937). Condena as desigualdades injustas e excessivas, que contradizem o Evangelho e ferem a dignidade humana (n. 1938)."
+        }
+      ]
     },
     {
       "id": "doutrina-social:liberdade-religiosa",
@@ -232,7 +404,7 @@
       "titulo": "Liberdade Religiosa",
       "categoria": "doutrina-social",
       "resumo": "O direito de toda pessoa a não ser coagida, em matéria religiosa, nem pelo Estado nem por qualquer outro poder humano, fundado na própria dignidade da pessoa.",
-      "corpo": "O Concílio Vaticano II, na declaração \"Dignitatis Humanae\" (1965), afirma que a pessoa humana tem direito à liberdade religiosa: ninguém deve ser coagido a agir contra a própria consciência em matéria religiosa, nem impedido de agir segundo ela, dentro dos justos limites, seja em público ou em particular, sozinho ou associado a outros. O documento funda esse direito tanto na razão quanto na própria revelação.\n\nA declaração representou um amadurecimento importante do pensamento católico depois de séculos de tensão com o liberalismo em torno do tema, e hoje serve de base doutrinal para a defesa de minorias religiosas perseguidas em diferentes partes do mundo, bem como fundamento para outras liberdades civis fundamentais.",
+      "corpo": "A liberdade religiosa é o direito de toda pessoa a não ser coagida, em matéria religiosa, pelo Estado nem por qualquer poder humano. A declaração \"Dignitatis Humanae\", do Concílio Vaticano II (1965), ensina que todos devem estar livres de coação, seja de indivíduos, de grupos sociais ou de qualquer autoridade humana. Por isso ninguém deve ser forçado a agir contra a própria consciência em matéria religiosa, nem impedido de agir segundo ela, dentro dos devidos limites, em privado ou em público, sozinho ou associado a outros (n. 2). O Catecismo retoma essa formulação no n. 2106.\n\nO Concílio funda esse direito na dignidade da pessoa humana, conhecida pela razão e pela Palavra de Deus (n. 2). Por isso o direito persiste mesmo em quem não cumpre o dever de buscar a verdade e aderir a ela. O Catecismo lembra esse dever no n. 2104, e ele não contradiz o respeito pelas outras religiões. O Catecismo esclarece no n. 2108 o que o direito não é: não é licença para aderir ao erro, nem um suposto direito ao erro. É um direito natural à imunidade de constrangimento exterior por parte do poder político, dentro dos justos limites, e deve ser reconhecido no ordenamento jurídico como direito civil.\n\nA razão teológica é a natureza da fé. O ato de fé é, por sua própria natureza, voluntário, e ninguém pode ser forçado a abraçar a fé contra a vontade (n. 10). O Concílio aponta o exemplo de Cristo, que convidou sem coagir, e dos Apóstolos, que pregaram pela palavra. Segundo ele, o reino de Cristo não se defende pela violência (n. 11). Os Apóstolos ensinaram também que \"deve-se obedecer antes a Deus do que aos homens\" (At 5,29). A declaração afirma ainda que a Igreja manteve sempre a doutrina de que ninguém deve ser coagido a acreditar (n. 12).\n\nO direito tem também uma dimensão comunitária e institucional. As comunidades religiosas têm direito à imunidade para se regerem por normas próprias, prestarem culto e ensinarem, desde que não se violem as justas exigências da ordem pública (n. 4). Cabe ao poder civil tutelar esse direito por leis justas e de modo eficaz (n. 6). Segundo o Concílio, o poder civil excede os seus limites quando presume dirigir ou impedir os atos religiosos (n. 3). O Catecismo acrescenta que, se um Estado reconhece civilmente um grupo religioso de modo especial, deve garantir a todos os cidadãos e comunidades o direito à liberdade religiosa (n. 2107).\n\nA liberdade religiosa não é ilimitada. Quem a exerce deve ter em conta os direitos alheios e os seus próprios deveres (n. 7). A restrição civil só é legítima quando e na medida em que for necessária. O Catecismo (n. 2109) precisa que os justos limites não se reduzem a uma \"ordem pública\" de cariz positivista ou naturalista. Eles são fixados em cada situação pela prudência política, conforme o bem comum, e ratificados pela autoridade civil segundo a ordem moral objetiva.\n\nA declaração marcou um desenvolvimento da doutrina sobre as relações entre a Igreja e a sociedade civil, depois de séculos de debate com o liberalismo. Ela afirma o direito à imunidade de coação, sem afirmar que todas as religiões sejam iguais. Hoje serve de base à defesa dos cristãos e de outras minorias religiosas perseguidas, e à promoção de outras liberdades civis fundamentais. Para o fiel, isso significa seguir a própria consciência bem formada, buscar a verdade, respeitar a consciência alheia e anunciar a fé por meio do testemunho e da persuasão, nunca da coerção.",
       "tags": [
         "Dignitatis Humanae",
         "Concílio Vaticano II",
@@ -240,7 +412,25 @@
       ],
       "imagem": null,
       "imagem_credito": null,
-      "ordem": 13
+      "ordem": 13,
+      "fontes": [
+        "Concílio Vaticano II, declaração Dignitatis Humanae (1965), nn. 2-4, 6-7 e 10-12",
+        "Catecismo da Igreja Católica, nn. 2104-2109"
+      ],
+      "faq": [
+        {
+          "pergunta": "A liberdade religiosa significa que todas as religiões são iguais?",
+          "resposta": "Não. O Catecismo (n. 2108) diz que ela não é permissão para aderir ao erro nem um direito ao erro. É o direito de não sofrer coação externa do poder político em matéria religiosa, fundado na dignidade da pessoa."
+        },
+        {
+          "pergunta": "A liberdade religiosa tem limites?",
+          "resposta": "Sim. A Dignitatis Humanae (n. 7) pede que se respeitem os direitos alheios e que a restrição civil só ocorra quando necessária. O Catecismo (n. 2109) diz que os justos limites se determinam pela prudência política, conforme o bem comum e a ordem moral objetiva."
+        },
+        {
+          "pergunta": "Por que a Igreja defende que ninguém seja forçado a crer?",
+          "resposta": "Porque o ato de fé é, por natureza, voluntário (Dignitatis Humanae, n. 10). Cristo convidou sem coagir, e a Igreja segue esse exemplo (nn. 11-12)."
+        }
+      ]
     },
     {
       "id": "doutrina-social:boa-politica-forma-de-caridade",
@@ -248,7 +438,7 @@
       "titulo": "A Boa Política como Forma de Caridade",
       "categoria": "doutrina-social",
       "resumo": "O princípio de que o empenho político, quando ordenado ao bem comum, é uma das formas mais altas do exercício da caridade cristã.",
-      "corpo": "A ideia de que a política, vivida com retidão, é \"a forma mais elevada da caridade\" remonta a Pio XI e foi retomada por Paulo VI; Francisco a desenvolve extensamente no quinto capítulo da encíclica \"Fratelli Tutti\" (2020), intitulado \"A melhor política\". Nessa perspectiva, o engajamento político não é uma vocação secundária ou moralmente suspeita, mas um caminho genuíno de serviço e até de santidade, quando verdadeiramente orientado ao bem de todos.\n\nEsse princípio contrasta com formas de política reduzidas a interesse de grupo, populismo ou corrupção: a Doutrina Social lembra que toda autoridade legítima existe para servir o bem comum, não para dominar ou se perpetuar no poder.",
+      "corpo": "A expressão \"boa política\" designa o exercício da atividade política orientado ao bem comum e vivido como serviço. A Igreja a entende como forma de caridade, isto é, do amor a Deus e ao próximo aplicado ao plano das instituições e das decisões coletivas. Na encíclica Fratelli tutti (2020), o Papa Francisco dedica a isso o quinto capítulo, intitulado \"A melhor política\". Ali afirma que a política é \"uma das formas mais preciosas de caridade\" (n. 180). O ensinamento tem raízes anteriores. Paulo VI, na carta apostólica Octogesima adveniens (1971), escreveu que a política é \"uma maneira exigente – se bem que não seja a única – de viver o compromisso cristão, ao serviço dos outros\" (n. 46).\n\nO fundamento está no mandamento do amor ao próximo, que o Evangelho põe no centro da vida cristã. O amor ao próximo não se limita às relações pessoais. Estende-se também às estruturas que ajudam ou ferem a vida das pessoas. Francisco distingue, nesse sentido, o amor que atende diretamente quem sofre do amor que cria instituições mais justas. Dá o exemplo do político que constrói uma ponte e, com isso, serve a muitos que atravessarão o rio (n. 186). A caridade política tem ainda, segundo o Papa, um amor preferencial pelos últimos (n. 187). Francisco lembra também que o político continua sendo uma pessoa, chamada a viver o amor nas relações cotidianas, e que há lugar na política para a ternura (n. 193).\n\nO Catecismo da Igreja Católica sustenta essa visão com a noção de bem comum. Define-o como o conjunto de condições sociais que permitem a grupos e pessoas alcançar mais plena e facilmente a própria perfeição (n. 1906). Seus elementos essenciais são o respeito à pessoa e aos seus direitos fundamentais, o bem-estar e o desenvolvimento da sociedade e a paz, entendida como a segurança de uma ordem justa (nn. 1907-1909). A comunidade política é o âmbito mais completo para realizá-lo, e cabe ao Estado defendê-lo e promovê-lo (n. 1910). Por isso a autoridade não existe para dominar ou se perpetuar no poder, mas para servir. O bem comum visa sempre o progresso das pessoas e se apoia na verdade, na justiça e no amor (n. 1912).\n\nDaí decorre o dever de participar. O Catecismo ensina que todos devem contribuir para o bem comum segundo o seu lugar e o seu papel (n. 1913). Essa participação começa pela responsabilidade pessoal nos próprios âmbitos, como a educação da família e o trabalho bem feito (n. 1914). Os cidadãos devem, na medida do possível, tomar parte ativa na vida pública (n. 1915). Francisco reconhece que muitos têm uma má imagem da política, por causa de erros, corrupção e ineficiência de alguns políticos (n. 176). Defende, porém, que ela não deve submeter-se à economia nem aos ditames da tecnocracia (n. 177). O abuso, portanto, não anula a vocação. Pede, ao contrário, que ela seja exercida com retidão.\n\nPara o fiel, isso significa que o empenho político, seja como candidato, servidor público, militante ou eleitor consciente, não é moralmente suspeito nem secundário. Pode ser um caminho de serviço e de santificação, desde que seja orientado ao bem de todos e não ao interesse de grupo, ao populismo ou à corrupção. A Igreja não impõe um partido nem um programa. Cabe aos cristãos, em especial aos leigos, buscar coerência entre suas escolhas e o Evangelho, com competência, honestidade e atenção aos mais pobres. O ensinamento não é, contudo, dever de todos de se candidatar. A participação toma formas diversas, conforme o país e a cultura (CIC, n. 1915).",
       "tags": [
         "Fratelli Tutti",
         "Francisco",
@@ -257,7 +447,27 @@
       ],
       "imagem": null,
       "imagem_credito": null,
-      "ordem": 14
+      "ordem": 14,
+      "fontes": [
+        "Papa Francisco, encíclica Fratelli tutti (2020), nn. 176-177, 180, 186-187 e 193",
+        "Papa Paulo VI, carta apostólica Octogesima adveniens (1971), n. 46",
+        "Catecismo da Igreja Católica, nn. 1905-1912",
+        "Catecismo da Igreja Católica, nn. 1913-1917"
+      ],
+      "faq": [
+        {
+          "pergunta": "A Igreja ensina que a política é uma forma de caridade?",
+          "resposta": "Sim. O Papa Francisco, na Fratelli tutti (n. 180), a chama de \"uma das formas mais preciosas de caridade\", quando busca o bem comum. Paulo VI já a descrevera como maneira exigente de viver o compromisso cristão ao serviço dos outros (Octogesima adveniens, n. 46)."
+        },
+        {
+          "pergunta": "O que é o bem comum segundo o Catecismo?",
+          "resposta": "É o conjunto de condições sociais que permitem a grupos e pessoas alcançar mais plena e facilmente a própria perfeição (CIC, n. 1906). Inclui o respeito à pessoa, o bem-estar e desenvolvimento da sociedade e a paz."
+        },
+        {
+          "pergunta": "Todo cristão deve entrar para a política?",
+          "resposta": "Não no sentido de se candidatar. O Catecismo pede que os cidadãos participem ativamente da vida pública, na medida do possível e de modos que variam conforme o país e a cultura (n. 1915). Essa participação começa pela responsabilidade pessoal em cada âmbito da vida (n. 1914)."
+        }
+      ]
     },
     {
       "id": "doutrina-social:fraternidade-e-amizade-social",
@@ -265,7 +475,7 @@
       "titulo": "Fraternidade e Amizade Social",
       "categoria": "doutrina-social",
       "resumo": "O chamado, desenvolvido por Francisco na encíclica Fratelli Tutti, a construir laços de fraternidade universal que superem fronteiras, nações e interesses particulares.",
-      "corpo": "Inspirada nas palavras de São Francisco de Assis a seus irmãos, a encíclica \"Fratelli Tutti\" (2020) toma como imagem central a parábola do Bom Samaritano (Lc 10,25-37), relida como modelo daquilo que o Papa Francisco chama de \"amizade social\": a capacidade de reconhecer no estranho, no diferente ou até no adversário, alguém a quem se deve amor concreto. Fraternidade universal e amizade social são descritas como \"dois polos inseparáveis\", cuja separação provoca deformação e polarização nociva.\n\nEsse princípio relaciona-se de perto com a solidariedade já presente nesta categoria, mas acrescenta uma dimensão própria: enquanto a solidariedade é sobretudo responsabilidade compartilhada pelo bem comum, a fraternidade acrescenta o reconhecimento afetivo do outro como irmão, independentemente de nacionalidade, raça ou religião.",
+      "corpo": "A expressão \"Fratelli tutti\" (\"todos irmãos\") dá nome à encíclica que o Papa Francisco assinou em Assis e publicou em 2020, com o subtítulo \"sobre a fraternidade e a amizade social\". No n. 1, o Papa lembra que São Francisco de Assis usava essas palavras para se dirigir aos irmãos e irmãs e lhes propor \"uma forma de vida com sabor a Evangelho\". Francisco de Assis vivia um amor que ultrapassa as barreiras da geografia e do espaço. A encíclica retoma essa inspiração e a aplica à vida social, econômica e política do mundo atual.\n\nA fraternidade tem raiz no Evangelho: Deus é Pai de todos, e todos os homens e mulheres têm a mesma dignidade. O texto-chave é a parábola do Bom Samaritano (Lc 10,25-37), que a encíclica comenta nos nn. 56-86. Diante de um homem ferido à beira do caminho, o sacerdote e o levita passam adiante, e o samaritano, um estrangeiro, se aproxima, cuida dele e paga o que for preciso. Segundo o n. 80, a parábola não nos convida a perguntar quem é o nosso vizinho, mas a nos tornarmos nós mesmos vizinhos, próximos. O n. 85 acrescenta que, para os cristãos, essa atitude implica reconhecer o próprio Cristo em cada irmão abandonado ou excluído (cf. Mt 25,35.40).\n\nA \"amizade social\" é a expressão que o Papa usa para a fraternidade vivida dentro das sociedades concretas, entre cidadãos, grupos e povos. No n. 142, a encíclica afirma que a fraternidade universal e a amizade social dentro de cada sociedade são \"dois polos inseparáveis e ambos essenciais\". Separar os dois polos deforma a vida social. Sem a abertura universal, o apego ao que é próprio se fecha em si mesmo. Sem as raízes locais, a abertura ao universal se torna abstrata. O n. 146 diz que não é possível ser saudavelmente local sem uma sincera e cordial abertura ao universal. O n. 99 rejeita o \"falso universalismo\" de quem vive viajando e não se compromete com a própria gente. O n. 100 rejeita também um universalismo autoritário e abstrato.\n\nA encíclica indica alguns meios para construir essa amizade. O primeiro é o diálogo: \"para nos encontrar e ajudar mutuamente, precisamos de dialogar\" (n. 198). Outro é a cultura do encontro, pois \"a vida é a arte do encontro\" (n. 215). O n. 218 acrescenta o reconhecimento do direito do outro de ser ele próprio e de ser diferente. A paz social, segundo o n. 228, não implica homogeneizar a sociedade. Ela permite trabalhar juntos, e o n. 232 diz que sua construção nunca está terminada. A encíclica pede ainda a caridade política, que o n. 180 descreve como uma das formas mais preciosas de caridade, porque busca o bem comum. Procurar uma amizade social que integre a todos, diz o mesmo número, não são meras utopias.\n\nA fraternidade está ligada à solidariedade, que a doutrina social já trata como responsabilidade compartilhada pelo bem comum. A fraternidade acrescenta o reconhecimento do outro como irmão, o que dá à solidariedade um fundamento mais profundo. O n. 137 afirma que hoje \"ou nos salvamos todos ou não se salva ninguém\".\n\nPara o fiel, isso se traduz em gestos concretos: não passar adiante diante de quem sofre (n. 67), cuidar dos mais frágeis, dialogar com quem pensa diferente e comprometer-se com o bem comum na família, na paróquia, no trabalho e na vida pública. A encíclica não propõe uma fraternidade apenas sentimental. Ela exige decisões, estruturas justas e perseverança, como no samaritano, que se aproxima e se responsabiliza.",
       "tags": [
         "Fratelli Tutti",
         "Francisco",
@@ -274,7 +484,27 @@
       ],
       "imagem": "https://upload.wikimedia.org/wikipedia/commons/b/b1/Vincent_van_Gogh_-_The_Good_Samaritan%2C_1890_-_Google_Art_Project.jpg",
       "imagem_credito": null,
-      "ordem": 15
+      "ordem": 15,
+      "fontes": [
+        "Papa Francisco, encíclica Fratelli tutti (2020), nn. 1, 56-86, 99-100",
+        "Papa Francisco, encíclica Fratelli tutti (2020), nn. 137, 142, 146",
+        "Papa Francisco, encíclica Fratelli tutti (2020), nn. 180, 198, 215, 218, 228-232",
+        "Bíblia Sagrada, Evangelho segundo Lucas 10,25-37; Evangelho segundo Mateus 25,31-46"
+      ],
+      "faq": [
+        {
+          "pergunta": "O que significa \"Fratelli tutti\"?",
+          "resposta": "Significa \"todos irmãos\". São palavras que São Francisco de Assis usava para se dirigir aos irmãos e irmãs, e o Papa Francisco as tomou como título de sua encíclica de 2020 sobre a fraternidade e a amizade social."
+        },
+        {
+          "pergunta": "O que é amizade social segundo o Papa Francisco?",
+          "resposta": "É a fraternidade vivida dentro das sociedades concretas, em que cada pessoa e cada grupo é reconhecido e se busca o bem comum. A encíclica a une à fraternidade universal como \"dois polos inseparáveis e ambos essenciais\" (n. 142)."
+        },
+        {
+          "pergunta": "Qual é o papel do Bom Samaritano na encíclica?",
+          "resposta": "A parábola é o modelo central do texto. Ela convida cada pessoa a se fazer próxima de quem está ferido ou excluído, em vez de perguntar quem merece ser considerado vizinho (n. 80)."
+        }
+      ]
     },
     {
       "id": "doutrina-social:desenvolvimento-integral-dos-povos",
@@ -282,7 +512,7 @@
       "titulo": "Desenvolvimento Integral dos Povos",
       "categoria": "doutrina-social",
       "resumo": "A doutrina de que o verdadeiro desenvolvimento não se mede apenas pelo crescimento econômico, mas deve promover a pessoa inteira e todas as pessoas.",
-      "corpo": "Na encíclica \"Populorum Progressio\" (1967), Paulo VI cunha a fórmula que se tornou quase proverbial: \"o desenvolvimento é o novo nome da paz\". O documento sustenta que o desenvolvimento autêntico não pode reduzir-se ao crescimento econômico, devendo promover \"todo o homem e todos os homens\" — isto é, as dimensões social, cultural, política e espiritual da pessoa, e não apenas o indicador material do produto nacional.\n\nEssa visão critica diretamente modelos de desenvolvimento que ignoram a justiça distributiva entre nações ricas e pobres, e lançou as bases para reflexões posteriores da Doutrina Social, como as encíclicas \"Caritas in Veritate\" e \"Laudato Si'\", que retomam e aprofundam o tema.",
+      "corpo": "Na encíclica Populorum Progressio (26 de março de 1967), o Papa Paulo VI tratou da questão social em escala mundial, num tempo em que a descolonização e o abismo entre nações ricas e pobres tornavam urgente o tema. Seu ponto de partida é que o desenvolvimento não se reduz ao crescimento econômico. Para ser autêntico, deve ser integral, isto é, promover \"todos os homens e o homem todo\" (n. 14): todas as pessoas, sem exclusão, e todas as dimensões da pessoa, do material ao cultural, moral e espiritual.\n\nA encíclica descreve o desenvolvimento como a passagem de \"condições menos humanas a condições mais humanas\" (n. 20). Entre as condições menos humanas estão a miséria, a fome, a ignorância e a opressão. As mais humanas incluem a posse do necessário, a instrução, o respeito pela dignidade dos outros, a cooperação e, por fim, o reconhecimento de Deus. Por isso o texto pede \"um humanismo total\" (n. 42), aberto ao transcendente. Cada pessoa é chamada a crescer e é responsável pelo próprio desenvolvimento, mas não o realiza sozinha.\n\nO fundamento está na Escritura e na Tradição. O ser humano é criado à imagem de Deus (Gn 1,26-27) e recebeu a terra para cultivá-la e guardá-la. Daí vem o princípio, retomado por Paulo VI, de que Deus destinou a terra \"ao uso de todos os homens e de todos os povos\" (n. 22). A propriedade privada, portanto, não é um direito incondicional e absoluto. O dever de solidariedade vale \"tanto para as pessoas como para os povos\" (n. 48), o que sustenta a ajuda aos países pobres, a proposta de \"um grande Fundo mundial\" (n. 51) e a crítica à ideia de que a livre troca baste, \"por si mesma\", para reger as relações internacionais (n. 58). Paulo VI também afirma que não se pode usar \"dois pesos e duas medidas\" no comércio entre as nações (n. 61).\n\nDessa visão vem a ligação entre desenvolvimento e paz. A frase \"o desenvolvimento é o novo nome da paz\" aparece no n. 87, ao final da encíclica, num apelo à colaboração entre os povos. A paz não é mera ausência de guerra. Ela exige justiça entre as nações e condições dignas de vida para todos.\n\nO Catecismo da Igreja Católica retoma esse ensinamento ao tratar da solidariedade entre as nações (nn. 2437-2442). Afirma que as nações ricas têm grave responsabilidade moral para com as que não conseguem assegurar por si o próprio desenvolvimento (n. 2439). Pede reformas das instituições econômicas e financeiras internacionais (n. 2440). Diz também que o desenvolvimento completo da sociedade inclui bens materiais a serviço da pessoa, respeito pelas identidades culturais e abertura à transcendência (n. 2441). A Populorum Progressio não é citada nesses números, que se apoiam sobretudo em João Paulo II, mas o ensinamento é o mesmo. Bento XVI, na Caritas in Veritate (2009), e Francisco, na Laudato Si' (2015), voltaram ao tema.\n\nPara o fiel, isso significa que a fé não é indiferente à pobreza e à injustiça entre os povos. O Catecismo lembra que cabe sobretudo aos leigos animar as realidades temporais com o seu compromisso cristão (n. 2442). Na prática, isso se traduz em consumo responsável, solidariedade concreta, apoio às obras de caridade e à cooperação missionária, e participação consciente na vida social e política, sempre em vista do bem comum e da dignidade de toda pessoa.",
       "tags": [
         "Populorum Progressio",
         "Paulo VI",
@@ -290,7 +520,26 @@
       ],
       "imagem": null,
       "imagem_credito": null,
-      "ordem": 16
+      "ordem": 16,
+      "fontes": [
+        "Papa Paulo VI, encíclica Populorum Progressio (1967), nn. 14, 20, 22, 42, 48, 51, 58, 61 e 87",
+        "Catecismo da Igreja Católica, nn. 2437-2442",
+        "Bíblia Sagrada, Gênesis 1,26-27"
+      ],
+      "faq": [
+        {
+          "pergunta": "O que significa \"desenvolvimento integral\" na Doutrina Social da Igreja?",
+          "resposta": "Significa promover \"todos os homens e o homem todo\" (Populorum Progressio, n. 14). O desenvolvimento deve alcançar todas as pessoas e todas as dimensões da pessoa, a material, a cultural, a moral e a espiritual, e não apenas a econômica."
+        },
+        {
+          "pergunta": "Em que parte da Populorum Progressio aparece que o desenvolvimento é o novo nome da paz?",
+          "resposta": "A frase aparece no n. 87, ao final da encíclica, num apelo à colaboração entre os povos. Antes dela, um título da encíclica já anuncia a ideia. Paulo VI liga a paz à justiça e ao desenvolvimento de todos os povos."
+        },
+        {
+          "pergunta": "Por que as nações ricas têm responsabilidade pelo desenvolvimento dos países pobres?",
+          "resposta": "O Catecismo (n. 2439) ensina que se trata de um dever de solidariedade e caridade. Quando a riqueza vem de recursos não pagos de forma justa, é também uma obrigação de justiça."
+        }
+      ]
     },
     {
       "id": "doutrina-social:globalizacao-da-solidariedade",
@@ -298,7 +547,7 @@
       "titulo": "Globalização da Solidariedade",
       "categoria": "doutrina-social",
       "resumo": "A proposta de que os laços de interdependência criados pela globalização econômica sejam orientados por critérios éticos de solidariedade, e não apenas pela lógica do mercado.",
-      "corpo": "Na encíclica \"Caritas in Veritate\" (2009), Bento XVI apresenta a \"caridade na verdade\" como princípio dinâmico em torno do qual gira toda a Doutrina Social, aplicando-o ao fenômeno da globalização: esta pode constituir uma oportunidade real de progresso para toda a família humana, mas apenas se acompanhada de uma renovação moral e cultural profunda e de um discernimento responsável sobre as opções tomadas em nome do bem comum.\n\nSem essa orientação ética, adverte o documento, a globalização econômica tende a aprofundar desigualdades em vez de reduzi-las. A encíclica retoma e atualiza, quarenta anos depois, os temas de \"Populorum Progressio\", propondo formas de governança capazes de subordinar a economia global ao bem comum de toda a humanidade.",
+      "corpo": "A expressão \"globalização da solidariedade\" resume um tema central da encíclica \"Caritas in veritate\" (2009), de Bento XVI. O papa parte de um fato: a interdependência entre pessoas e povos cresceu muito. Ele observa, porém, que essa interdependência real nem sempre vem acompanhada de uma interação ética entre as consciências (n. 9). Por isso a Doutrina Social não pede só que a globalização aconteça. Pede que ela seja orientada para o bem de toda a família humana.\n\nPara Bento XVI, a globalização, \"a priori\", não é boa nem má: \"será aquilo que as pessoas fizerem dela\" (n. 42). Ela pode ajudar regiões inteiras a sair do subdesenvolvimento (n. 33). Mas, sem a guia da caridade na verdade, pode gerar novos riscos e divisões. Por isso a encíclica não a trata como um processo apenas econômico. Quer que seja conduzida por uma cultura personalista e comunitária, aberta à transcendência, cujo critério vem da unidade da família humana. Nessa linha, o papa afirma que o bem comum e o empenho em seu favor \"não podem deixar de assumir as dimensões da família humana inteira\" (n. 7).\n\nO fundamento dessa proposta é a solidariedade, que o Catecismo apresenta como uma exigência da fraternidade humana e cristã. Ele também a chama de \"amizade\" ou \"caridade social\" (CIC, n. 1939). A encíclica leva o princípio à escala mundial e o apresenta como um dever: a solidariedade universal é \"não só um facto e um benefício, mas também um dever\" (n. 43). A raiz bíblica está na unidade do gênero humano, criado à imagem de Deus, e no mandamento do amor ao próximo, que Jesus estende a todos (cf. Lc 10,25-37).\n\nA encíclica indica caminhos concretos. A solidariedade deve andar junto com a subsidiariedade. A subsidiariedade é, antes de tudo, uma ajuda à pessoa (n. 57). Por isso o princípio deve \"ser mantido estritamente ligado\" ao da solidariedade (n. 58). Sem a solidariedade, a subsidiariedade pode degenerar em assistencialismo paternalista. Sem a subsidiariedade, a solidariedade pode ficar presa a um assistencialismo que humilha quem recebe ajuda. A encíclica também pede, no n. 67, uma autoridade política mundial regida pelo direito. Ela deveria servir a esses fins e respeitar a subsidiariedade. O documento propõe isso como orientação e não como solução técnica. A Igreja não oferece soluções técnicas para os problemas econômicos e políticos (cf. n. 9).\n\nPara o fiel, isso significa que a solidariedade não se limita à esmola ocasional nem ao sentimento passageiro. Ela atinge as escolhas de consumo, de trabalho, de investimento e de voto. Atinge também o modo de olhar para os povos mais pobres, que o fiel deve reconhecer como membros da mesma família humana. A caridade, vivida na verdade, leva a buscar o desenvolvimento integral de cada pessoa e de todos os povos. A \"globalização da solidariedade\" não é, portanto, um programa político fechado. É uma tarefa moral e cultural que a Igreja propõe a todos.",
       "tags": [
         "Caritas in Veritate",
         "Bento XVI",
@@ -306,7 +555,25 @@
       ],
       "imagem": null,
       "imagem_credito": null,
-      "ordem": 17
+      "ordem": 17,
+      "fontes": [
+        "Papa Bento XVI, encíclica Caritas in veritate (2009), nn. 7, 9, 33, 42, 43, 57-58 e 67",
+        "Catecismo da Igreja Católica, n. 1939"
+      ],
+      "faq": [
+        {
+          "pergunta": "O que a Igreja quer dizer com globalização da solidariedade?",
+          "resposta": "Quer dizer que a crescente interdependência entre povos deve ser orientada pela caridade na verdade e pelo bem comum de toda a família humana, e não apenas pela lógica do mercado. Bento XVI trata disso na encíclica Caritas in veritate."
+        },
+        {
+          "pergunta": "A Igreja condena a globalização?",
+          "resposta": "Não. Segundo a Caritas in veritate, a globalização não é boa nem má em si mesma, pois será o que as pessoas fizerem dela (n. 42). Pode ajudar a superar o subdesenvolvimento, mas sem orientação ética gera novos riscos e divisões (n. 33)."
+        },
+        {
+          "pergunta": "Qual é a relação entre solidariedade e subsidiariedade?",
+          "resposta": "A Caritas in veritate (n. 58) ensina que o princípio de subsidiariedade deve ser mantido estritamente ligado ao de solidariedade. A subsidiariedade ajuda a pessoa a assumir suas responsabilidades (n. 57), e a solidariedade garante que ninguém seja deixado sem apoio."
+        }
+      ]
     },
     {
       "id": "doutrina-social:economia-a-servico-da-pessoa-humana",
@@ -314,7 +581,7 @@
       "titulo": "Economia a Serviço da Pessoa Humana",
       "categoria": "doutrina-social",
       "resumo": "O princípio de que nenhum sistema econômico pode ser aceito se sacrificar a dignidade da pessoa humana às suas próprias engrenagens.",
-      "corpo": "Escrita em 1991, no centenário da \"Rerum Novarum\" e logo depois da queda dos regimes comunistas do Leste Europeu, a encíclica \"Centesimus Annus\" de João Paulo II submete a uma crítica igualmente severa tanto o coletivismo marxista quanto as formas de capitalismo que ignoram a dimensão ética e social da economia. O Papa é explícito em não propor uma \"terceira via\" institucional entre os dois sistemas: o que defende é que a economia de mercado só é legítima quando emoldurada por um sólido contexto jurídico e ético a serviço da liberdade humana integral.\n\nO documento reafirma a primazia do trabalho sobre o capital e o destino universal dos bens, princípios já tratados nesta categoria, insistindo que toda estrutura econômica é meio, nunca fim em si mesma — e que seu critério último de avaliação deve ser sempre o serviço prestado à pessoa humana.",
+      "corpo": "A expressão \"economia a serviço da pessoa humana\" resume um princípio central da doutrina social da Igreja: a economia é um meio, não um fim. O Catecismo ensina que o desenvolvimento das atividades econômicas e o crescimento da produção destinam-se a prover às necessidades dos seres humanos (n. 2426). Por isso, nenhum sistema econômico se justifica por sua própria eficiência. Ele se justifica pelo serviço que presta às pessoas e às comunidades, e a vida econômica não pode visar apenas a multiplicar os bens produzidos nem a aumentar o lucro ou o poder.\n\nO Compêndio da Doutrina Social da Igreja afirma que a relação entre moral e economia é \"necessária e intrínseca\" (n. 331). A moral não é um freio externo à economia. Ela a orienta para o seu verdadeiro fim. O Compêndio acrescenta que a eficiência econômica e o desenvolvimento solidário não são objetivos alternativos (n. 332). Para ter caráter moral, a atividade econômica deve ter como sujeitos todos os homens e todos os povos (n. 333). Seu objeto é a formação da riqueza e o seu incremento progressivo, mas sempre em vista do desenvolvimento humano integral (n. 334). A empresa, por sua vez, deve caracterizar-se pela capacidade de servir ao bem comum da sociedade (n. 338).\n\nO desenvolvimento mais conhecido desse princípio está na encíclica Centesimus Annus, que João Paulo II publicou em 1991, no centenário da Rerum novarum. O Papa reconhece que a economia de empresa tem aspectos positivos, cuja raiz é a liberdade da pessoa (n. 32), e que o livre mercado é um instrumento eficaz. Lembra, porém, que existe algo \"devido ao homem porque é homem\" (n. 34). Ele critica o sistema socialista pelo erro de caráter antropológico que o marca (n. 13). Também critica o sistema que subordina o trabalho ao capital e propõe uma sociedade do trabalho livre, da empresa e da participação. Segundo o texto, essa sociedade não se contrapõe ao livre mercado, mas exige que ele seja oportunamente controlado (n. 35). Lá se diz ainda que o lucro é um regulador da vida da empresa, \"mas não o único\" (n. 35).\n\nSobre o capitalismo, o Papa observa que se pode falar de \"economia de empresa\", \"economia de mercado\" ou \"economia livre\". A resposta à pergunta sobre a validade desse sistema depende do que se entende por ele. Se significa a liberdade econômica exercida \"num sólido contexto jurídico que a coloque ao serviço da liberdade humana integral\", a resposta é positiva (n. 42). Ele acrescenta que a Igreja não tem modelos a propor e que a doutrina social é uma orientação ideal indispensável, que pede que mercado e empresa sejam orientados para o bem comum (n. 43). O Compêndio segue a mesma linha ao dizer que a justa apreciação da economia de mercado depende da perspectiva do desenvolvimento integral e solidário (n. 335). Cabe ao Estado, além disso, garantir a segurança e secundar a atividade das empresas (n. 48).\n\nO consumismo é um dos desvios que a encíclica denuncia. Ele orienta a vida \"ao ter e não ao ser\" e adota um estilo de vida que apenas se presume melhor, embora não seja mal desejar uma vida melhor (n. 36). Na vida do fiel, o princípio tem consequências práticas. Quem trabalha, empreende, investe, consome ou governa deve perguntar-se se o que faz respeita a dignidade das pessoas envolvidas, a começar pelos trabalhadores, e se serve ao bem comum. Isso não leva a rejeitar a iniciativa privada nem o mercado. Leva a exigir que ambos tenham como medida a pessoa humana, e não o contrário.",
       "tags": [
         "Centesimus Annus",
         "João Paulo II",
@@ -322,7 +589,26 @@
       ],
       "imagem": null,
       "imagem_credito": null,
-      "ordem": 18
+      "ordem": 18,
+      "fontes": [
+        "Catecismo da Igreja Católica, n. 2426",
+        "Papa João Paulo II, encíclica Centesimus Annus (1991), nn. 13, 32, 34-36, 42-43 e 48",
+        "Pontifício Conselho Justiça e Paz, Compêndio da Doutrina Social da Igreja (2004), nn. 331-335 e 338"
+      ],
+      "faq": [
+        {
+          "pergunta": "A Igreja propõe uma terceira via entre capitalismo e socialismo?",
+          "resposta": "Não. Na Centesimus Annus, João Paulo II afirma que a Igreja não tem modelos a propor (n. 43). A doutrina social é uma orientação ideal que pede que mercado e empresa sirvam ao bem comum. O Papa critica o sistema socialista e também o sistema que subordina o trabalho ao capital."
+        },
+        {
+          "pergunta": "A Igreja aprova a economia de mercado?",
+          "resposta": "Reconhece o valor do mercado e da empresa, que têm sua raiz na liberdade da pessoa. Condiciona esse valor a um sólido contexto jurídico e ético que os coloque a serviço da liberdade humana integral (Centesimus Annus, n. 42)."
+        },
+        {
+          "pergunta": "O lucro é condenado pela doutrina social?",
+          "resposta": "Não. A Centesimus Annus (n. 35) diz que o lucro é um regulador da vida da empresa, mas não o único. Também contam os fatores humanos e morais, que garantem a vida da empresa como comunidade de pessoas."
+        }
+      ]
     },
     {
       "id": "doutrina-social:familia-celula-fundamental-da-sociedade",
@@ -330,7 +616,7 @@
       "titulo": "Família, Célula Fundamental da Sociedade",
       "categoria": "doutrina-social",
       "resumo": "O reconhecimento da família, fundada no matrimônio, como a primeira e mais fundamental das sociedades humanas, anterior e superior ao próprio Estado.",
-      "corpo": "O Compêndio da Doutrina Social da Igreja dedica todo o seu quinto capítulo à família, apresentada como a \"primeira sociedade natural\", à qual corresponde o direito de ser protegida pelo Estado, e não absorvida ou substituída por ele — aplicação direta do princípio de subsidiariedade já tratado nesta categoria. O Catecismo resume essa convicção afirmando que \"a família é a célula original da vida social\" (CIC 2207).\n\nDessa concepção decorrem direitos específicos que a Doutrina Social defende como próprios da família: o direito dos pais de educar os filhos segundo as próprias convicções morais e religiosas, a autonomia doméstica legítima e o dever do Estado e de outras instituições de apoiá-la em suas necessidades, sem jamais pretender ocupar seu lugar insubstituível.",
+      "corpo": "A Igreja ensina que a família, fundada no matrimônio entre um homem e uma mulher, é a primeira e mais fundamental das sociedades humanas. O Catecismo afirma que \"a família é a célula original da vida social\" (CIC 2207). Ela existe antes do Estado e de qualquer outra instituição política. Por isso o Compêndio da Doutrina Social da Igreja, em seu quinto capítulo, a apresenta como a primeira sociedade natural, titular de direitos próprios e originários (Compêndio, n. 211).\n\nEssa convicção tem raízes na Escritura e na Tradição. O livro do Gênesis mostra o ser humano criado como homem e mulher, à imagem de Deus, chamados à comunhão e à fecundidade (Gn 1,27-28; 2,24). O Filho de Deus quis viver em uma família, a de Nazaré, e Jesus confirmou a unidade e a indissolubilidade do matrimônio (Mt 19,4-6). A tradição cristã chama a família de \"igreja doméstica\", porque nela se aprendem a fé, a oração e o amor. O Catecismo ensina que a família é o lugar onde a pessoa é acolhida e onde se aprende a viver em sociedade (CIC 2207-2208). O Compêndio chama a família de \"escola das virtudes sociais\" e a considera a primeira formadora da pessoa para a vida em comum.\n\nDa prioridade da família decorre o que se diz do Estado. A família não recebe seus direitos da autoridade civil, que deve reconhecê-los e protegê-los. O Compêndio fala da prioridade da família em relação à sociedade e ao Estado (n. 214). Aqui se aplica o princípio de subsidiariedade. Quando as famílias não conseguem cumprir sozinhas suas tarefas, as sociedades mais amplas têm o dever de ajudá-las. O Estado não deve absorver essas tarefas nem as substituir (CIC 2209-2211). A comunidade política deve respeitar a família, ajudá-la e garantir as condições de que ela precisa, como a estabilidade, a moradia, o trabalho digno e a segurança. O Catecismo trata desses temas ao comentar o quarto mandamento.\n\nA educação dos filhos mostra bem esse ensino. Os pais são os primeiros responsáveis pela educação dos filhos, e esse papel é original e insubstituível (CIC 2221-2223; Compêndio, n. 239). Por isso a Doutrina Social defende o direito dos pais de educar os filhos segundo suas convicções morais e religiosas, e de escolher livremente as escolas e os meios educativos. O Estado e as escolas colaboram com os pais e não os substituem. A Igreja também reconhece à família uma autonomia legítima na vida doméstica, que ela deve exercer com responsabilidade.\n\nPara o fiel, esse ensino tem consequências práticas. Cada um é chamado a cuidar da própria família, a transmitir a fé e a viver em casa a caridade, o perdão e o serviço. Cabe também aos cristãos defender, na vida pública, políticas e leis que apoiem as famílias, sobretudo as mais pobres e numerosas. A Igreja ensina que o bem da sociedade depende da saúde das famílias, e que as famílias ajudam as outras instituições mais do que dependem delas.",
       "tags": [
         "família",
         "subsidiariedade",
@@ -338,7 +624,27 @@
       ],
       "imagem": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Christmas_family_by_John_Lewis_Krimmel_c_1812.jpg",
       "imagem_credito": null,
-      "ordem": 19
+      "ordem": 19,
+      "fontes": [
+        "Catecismo da Igreja Católica, nn. 2207-2211",
+        "Catecismo da Igreja Católica, nn. 2221-2223",
+        "Pontifício Conselho Justiça e Paz, Compêndio da Doutrina Social da Igreja (2004), cap. V, nn. 209-214 e 237-239",
+        "Bíblia Sagrada, Gênesis 1,27-28; 2,24; Mateus 19,4-6"
+      ],
+      "faq": [
+        {
+          "pergunta": "Por que a Igreja chama a família de célula fundamental da sociedade?",
+          "resposta": "Porque a família é a primeira comunidade em que a pessoa nasce, é acolhida e aprende a viver com os outros. Ela vem antes do Estado, e a sociedade depende dela para formar cidadãos (CIC 2207)."
+        },
+        {
+          "pergunta": "O que a subsidiariedade tem a ver com a família?",
+          "resposta": "A subsidiariedade ensina que as sociedades maiores, como o Estado, devem ajudar a família quando ela precisa, sem tomar o lugar dela nem assumir tarefas que ela cumpre bem, como a educação dos filhos (CIC 2209-2211)."
+        },
+        {
+          "pergunta": "Quem tem a primeira responsabilidade pela educação dos filhos?",
+          "resposta": "São os pais. A Igreja ensina que o papel deles é original e insubstituível, e que o Estado e a escola devem colaborar com eles e respeitar o direito deles de educar os filhos conforme suas convicções (CIC 2221-2223)."
+        }
+      ]
     },
     {
       "id": "doutrina-social:cultura-do-descarte",
@@ -346,7 +652,7 @@
       "titulo": "Rejeição da Cultura do Descarte",
       "categoria": "doutrina-social",
       "resumo": "A crítica do Papa Francisco a uma mentalidade que trata pessoas e coisas como descartáveis quando deixam de ser úteis ou produtivas, e o chamado a uma cultura do encontro e do cuidado.",
-      "corpo": "Na exortação apostólica \"Evangelii Gaudium\" (2013, n. 53), Francisco denuncia o surgimento de uma \"cultura do descarte\", própria de uma economia que \"mata\" ao excluir sistematicamente quem já \"não serve\": os idosos abandonados, os doentes crônicos, os desempregados de longa data, os não nascidos. Não se trata, adverte o Papa, de uma política específica, mas de uma mentalidade mais ampla e difusa, subjacente a muitas formas concretas de exclusão social e econômica.\n\nO tema é desenvolvido depois em \"Laudato Si'\" e \"Fratelli Tutti\", sempre em contraste com o que Francisco chama de \"cultura do encontro\": o reconhecimento de que toda pessoa possui dignidade inalienável, independentemente de sua capacidade produtiva ou utilidade imediata para os outros.",
+      "corpo": "A expressão \"cultura do descarte\" (ou do \"descartável\") vem do magistério do Papa Francisco. Ela descreve uma mentalidade que trata pessoas e coisas como bens de consumo. Quando deixam de ser úteis, rentáveis ou convenientes, são postas de lado. Não é uma definição dogmática nem um termo técnico da teologia. É uma chave de leitura social, usada para denunciar práticas e atitudes contrárias à dignidade da pessoa humana.\n\nO ponto de partida é a exortação apostólica Evangelii Gaudium (2013). No n. 53, Francisco diz \"não\" a uma economia da exclusão e da desigualdade social, que \"mata\", e o liga ao mandamento \"não matar\". Ele aponta um contraste: a morte de um idoso em situação de rua passa despercebida, enquanto uma queda na Bolsa vira notícia. Aponta também que se desperdiça comida enquanto há pessoas com fome. Denuncia ainda a cultura do \"descartável\". Segundo ele, os excluídos já não são apenas explorados, mas \"sobras\". No n. 54, o Papa critica a confiança ingênua de que o crescimento econômico, por si só, produziria justiça. Ele diz que essa confiança leva a uma \"globalização da indiferença\", que nos acostuma ao sofrimento alheio.\n\nO tema volta em outros documentos. Na encíclica Laudato Si' (2015), o n. 22 liga os problemas ambientais à \"cultura do descarte\", que atinge tanto os seres humanos excluídos quanto os recursos naturais transformados em lixo. O n. 43 também fala do seu efeito sobre a vida das pessoas. Em Fratelli Tutti (2020), nn. 18-19, Francisco observa que partes da humanidade parecem sacrificáveis e que as pessoas já não são vistas como valor primário a respeitar e tutelar. Isso vale, sobretudo, para pobres, pessoas com deficiência, nascituros e idosos. Ele afirma que o descarte atinge \"os próprios seres humanos\", e não só alimentos ou bens supérfluos.\n\nO fundamento dessa crítica é a dignidade de toda pessoa, criada à imagem de Deus (Gn 1,27). Essa dignidade não depende de produtividade, saúde, idade ou utilidade econômica. O Evangelho a reforça ao identificar Cristo com os pequenos: \"Todas as vezes que o fizestes a um destes meus irmãos mais pequeninos, foi a mim que o fizestes\" (Mt 25,40). Por isso, a Igreja vê no descarte mais do que um problema econômico: é uma falha moral, que fere a fraternidade e a justiça.\n\nA essa lógica Francisco contrapõe a \"cultura do encontro\", expressão que aparece, por exemplo, em Fratelli Tutti, n. 30, onde ele contrasta o confronto com o encontro. Trata-se de aproximar-se do outro, reconhecê-lo como irmão e assumir responsabilidade por ele, em vez de ignorá-lo ou eliminá-lo.\n\nNa vida do fiel, isso se traduz em gestos concretos: cuidar dos idosos e dos doentes, acolher migrantes e pobres, defender a vida em todas as fases e respeitar o trabalho digno. Inclui também evitar o desperdício e cuidar da criação, a \"casa comum\". O ensinamento não propõe um programa político específico. Convida cada cristão e cada sociedade a examinar mentalidades e estruturas à luz do Evangelho.",
       "tags": [
         "Evangelii Gaudium",
         "Francisco",
@@ -354,7 +660,27 @@
       ],
       "imagem": null,
       "imagem_credito": null,
-      "ordem": 20
+      "ordem": 20,
+      "fontes": [
+        "Papa Francisco, exortação apostólica Evangelii Gaudium (2013), nn. 53-54",
+        "Papa Francisco, encíclica Laudato Si' (2015), nn. 22 e 43",
+        "Papa Francisco, encíclica Fratelli Tutti (2020), nn. 18-19 e 30",
+        "Bíblia Sagrada, Gênesis 1,27 e Mateus 25,40"
+      ],
+      "faq": [
+        {
+          "pergunta": "O que o Papa Francisco quer dizer com \"cultura do descarte\"?",
+          "resposta": "É uma mentalidade que trata pessoas e coisas como descartáveis quando deixam de ser úteis ou rentáveis. Em Evangelii Gaudium, n. 53, ele fala dos excluídos como \"sobras\" de uma economia da exclusão."
+        },
+        {
+          "pergunta": "Quem são as pessoas mais atingidas pela cultura do descarte?",
+          "resposta": "Em Fratelli Tutti, n. 18, Francisco cita sobretudo os pobres, as pessoas com deficiência, os nascituros e os idosos. Ele observa que partes da humanidade parecem sacrificáveis."
+        },
+        {
+          "pergunta": "O que é a \"cultura do encontro\"?",
+          "resposta": "É a alternativa proposta por Francisco ao descarte e ao confronto: aproximar-se do outro, reconhecer sua dignidade e assumir cuidado por ele. Ela aparece, por exemplo, em Fratelli Tutti, n. 30."
+        }
+      ]
     }
   ]
 }
