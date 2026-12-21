@@ -268,7 +268,7 @@ def test_own_voice_flow_waits_for_the_recording(client: TestClient) -> None:
 
 def test_own_voice_in_every_format(client: TestClient) -> None:
     # Todos os modelos sincronizam a gravação de quem administra, inclusive o Pergaminho.
-    for formato in ("cinema", "catequese", "objecao"):
+    for formato in ("cinema", "catequese", "objecao", "animado"):
         response = client.post(
             "/api/admin/pedidos", json={"tema": "Os sacramentos", "formato": formato, "voz_propria": True}, headers=ADMIN
         )

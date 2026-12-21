@@ -94,13 +94,14 @@ def test_new_request_needs_a_theme_and_a_known_format() -> None:
         new_request({"tema": "x", "formato": "meme"})  # o meme saiu do painel
     assert new_request({"tema": "Os sacramentos", "formato": "catequese"}).format == "catequese"
     assert new_request({"tema": "Católico adora imagens?", "formato": "objecao"}).format == "objecao"
+    assert new_request({"tema": "E se não existisse domingo?", "formato": "animado"}).format == "animado"
     with pytest.raises(ValidationError):
         new_request({"tema": "x", "pergunta": "Sem interrogação"})
 
 
 def test_known_lists() -> None:
     assert "santos" in REEL_THEMES and "curiosidades" in REEL_THEMES
-    assert VIDEO_FORMATS == ("cinema", "catequese", "objecao")
+    assert VIDEO_FORMATS == ("cinema", "catequese", "objecao", "animado")
 
 
 def test_own_voice_in_every_format() -> None:
