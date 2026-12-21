@@ -13,6 +13,7 @@ Vídeo pronto entra como rascunho: só aparece no site depois de publicado no pa
 from __future__ import annotations
 
 import hmac
+from time import monotonic
 from typing import Annotated, Literal
 
 from fastapi import APIRouter, Body, Header, Path, Query, Request, Response
@@ -87,6 +88,25 @@ def _requests(request: Request) -> VideoRequestRepository:
             message="O estúdio está indisponível.", code="ESTUDIO_INDISPONIVEL"
         )
     return repo
+
+
+# O gerador pergunta pela fila a cada 30 s. Com a fila vazia, a resposta vem da memória:
+# sem consulta, o Neon suspende a computação e não gasta a cota do mês. A API roda num
+# processo só; por garantia, o banco é reconferido de tempos em tempos.
+FILA_RECONFERIR = 6 * 3600
+
+
+def _fila_vazia(request: Request, repo: VideoRequestRepository) -> bool:
+    marca = getattr(request.app.state, "estudio_fila_vazia", None)
+    return (
+        marca is not None
+        and marca[0] is repo
+        and monotonic() - marca[1] < FILA_RECONFERIR
+    )
+
+
+def _marcar_fila(request: Request, repo: VideoRequestRepository | None, vazia: bool) -> None:
+    request.app.state.estudio_fila_vazia = (repo, monotonic()) if vazia else None
 
 
 def _r2() -> R2Config:
@@ -322,7 +342,9 @@ async def admin_create_request(
         new = new_request(body)
     except ValidationError as error:
         raise _invalid(error) from error
-    return _request_json(await _requests(request).create(new))
+    created = await _requests(request).create(new)
+    _marcar_fila(request, None, vazia=False)
+    return _request_json(created)
 
 
 async def _set_status(
@@ -337,6 +359,8 @@ async def _set_status(
     updated = await _requests(request).update(request_id, **fields)
     if updated is None:
         raise NotFoundException("Pedido não encontrado.", code="PEDIDO_NAO_ENCONTRADO")
+    if status == "na_fila":
+        _marcar_fila(request, None, vazia=False)
     return _request_json(updated)
 
 
@@ -369,7 +393,11 @@ async def worker_next(
 ) -> Response | dict[str, object]:
     _worker(x_estudio_token)
     _r2()  # sem o R2 configurado, o vídeo pronto não teria para onde ir
-    claimed = await _requests(request).claim_next()
+    repo = _requests(request)
+    if _fila_vazia(request, repo):
+        return Response(status_code=204)
+    claimed = await repo.claim_next()
+    _marcar_fila(request, repo, vazia=claimed is None)
     return _request_json(claimed) if claimed else Response(status_code=204)
 
 
@@ -511,4 +539,5 @@ async def admin_voice(
     )
     if updated is None:
         raise NotFoundException("Pedido não encontrado.", code="PEDIDO_NAO_ENCONTRADO")
+    _marcar_fila(request, None, vazia=False)
     return _request_json(updated)

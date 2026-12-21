@@ -273,3 +273,59 @@ def test_own_voice_in_every_format(client: TestClient) -> None:
             "/api/admin/pedidos", json={"tema": "Os sacramentos", "formato": formato, "voz_propria": True}, headers=ADMIN
         )
         assert response.status_code == 201 and response.json()["voz_propria"] is True, formato
+
+
+def test_fila_vazia_nao_acorda_o_banco(
+    client: TestClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    """O gerador pergunta a cada 30 s: com a fila vazia, a resposta sai da memória,
+    sem consultar o banco (o Neon dorme e não gasta a cota de computação)."""
+    repo = client.app.state.video_request_repository
+    consultas: list[int] = []
+    original = repo.claim_next
+
+    async def contando() -> object:
+        consultas.append(1)
+        return await original()
+
+    monkeypatch.setattr(repo, "claim_next", contando)
+
+    for _ in range(5):
+        assert client.post("/api/estudio/proximo", headers=WORKER).status_code == 204
+    assert len(consultas) == 1
+
+    request_id = client.post(
+        "/api/admin/pedidos", json={"tema": "Missa"}, headers=ADMIN
+    ).json()["id"]
+    assert client.post("/api/estudio/proximo", headers=WORKER).json()["id"] == request_id
+    assert client.post("/api/estudio/proximo", headers=WORKER).status_code == 204
+    assert client.post("/api/estudio/proximo", headers=WORKER).status_code == 204
+    assert len(consultas) == 3
+
+    # Refazer e a gravação da voz também põem o pedido de volta na fila.
+    client.post(f"/api/admin/pedidos/{request_id}/refazer", headers=ADMIN)
+    assert client.post("/api/estudio/proximo", headers=WORKER).json()["id"] == request_id
+    assert client.post("/api/estudio/proximo", headers=WORKER).status_code == 204
+    url = settings.r2_public_base_url.rstrip("/") + "/vozes/missa.webm"
+    client.post(f"/api/admin/pedidos/{request_id}/voz", json={"voz_url": url}, headers=ADMIN)
+    assert client.post("/api/estudio/proximo", headers=WORKER).json()["id"] == request_id
+
+
+def test_fila_vazia_reconfere_o_banco_de_tempos_em_tempos(
+    client: TestClient, monkeypatch: pytest.MonkeyPatch
+) -> None:
+    from app.interface.studio import router
+
+    agora = [1000.0]
+    monkeypatch.setattr(router, "monotonic", lambda: agora[0])
+    assert client.post("/api/estudio/proximo", headers=WORKER).status_code == 204
+    # Um pedido que entrou direto no banco, sem passar por esta API.
+    repo = client.app.state.video_request_repository
+    import asyncio
+
+    from app.domain.studio.rules import new_request
+
+    asyncio.run(repo.create(new_request({"tema": "Missa"})))
+    assert client.post("/api/estudio/proximo", headers=WORKER).status_code == 204
+    agora[0] += router.FILA_RECONFERIR + 1
+    assert client.post("/api/estudio/proximo", headers=WORKER).status_code == 200
