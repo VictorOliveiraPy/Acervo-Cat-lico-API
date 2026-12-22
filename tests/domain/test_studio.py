@@ -101,7 +101,7 @@ def test_new_request_needs_a_theme_and_a_known_format() -> None:
 
 def test_known_lists() -> None:
     assert "santos" in REEL_THEMES and "curiosidades" in REEL_THEMES
-    assert VIDEO_FORMATS == ("cinema", "catequese", "objecao", "animado")
+    assert VIDEO_FORMATS == ("cinema", "catequese", "objecao", "animado", "animado_historia", "animado_eu")
 
 
 def test_own_voice_in_every_format() -> None:

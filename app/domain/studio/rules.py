@@ -23,9 +23,10 @@ REEL_THEMES: dict[str, str] = {
 }
 # Cinema: pinturas em 3D, narrado. Catequese: o modelo Pergaminho do videos-py, narrado
 # e didático. Objeção: uma objeção comum à fé e a resposta, sobre pinturas. Animado:
-# um "E se...?" de 45 a 60 s com bonequinhos em cenários 3D. Todos saem com a voz de
+# bonequinhos em cenários 3D, de 60 a 80 s, em três estilos: "E se...?" (animado),
+# história contada pelo catequista (animado_historia) e primeira pessoa (animado_eu). Todos saem com a voz de
 # quem administra (clonada ou gravada), nunca a sintética.
-VIDEO_FORMATS = ("cinema", "catequese", "objecao", "animado")
+VIDEO_FORMATS = ("cinema", "catequese", "objecao", "animado", "animado_historia", "animado_eu")
 
 _SLUG = re.compile(r"^[a-z0-9]+(?:-[a-z0-9]+)*$")
 MAX_TITLE = 140
@@ -127,7 +128,7 @@ def new_request(data: Mapping[str, object]) -> NewVideoRequest:
         raise ValidationError("pergunta: termine com ponto de interrogação.")
     video_format = data.get("formato", "cinema")
     if video_format not in VIDEO_FORMATS:
-        raise ValidationError("formato: cinema, catequese, objeção ou animado.")
+        raise ValidationError("formato: cinema, catequese, objeção ou um dos animados (E se, história, primeira pessoa).")
     own_voice = data.get("voz_propria", False)
     if not isinstance(own_voice, bool):
         raise ValidationError("voz_propria: sim ou não.")
